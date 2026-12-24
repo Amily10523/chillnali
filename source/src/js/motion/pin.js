@@ -20,7 +20,23 @@ export function setupPin(root) {
     an = null,
     tm = 0,
     want = null;
-  const look = $('.look', p);
+  const look = $('.look', p),
+    pupil = $('.pu', p);
+  let zoom = null;
+  /* 換到新的票：眼珠先縮小，落地時放大一下 */
+  const widen = () => {
+    if (zoom) zoom.cancel();
+    zoom = pupil.animate(
+      [
+        { transform: 'scale(1)' },
+        { transform: 'scale(.55)', offset: 0.3 },
+        { transform: 'scale(.55)', offset: 0.55 },
+        { transform: 'scale(1.14)', offset: 0.78 },
+        { transform: 'scale(1)' },
+      ],
+      { duration: 1000, easing: 'ease-in-out' },
+    );
+  };
   const spot = (c) => [c.offsetLeft + c.offsetWidth - 78, c.offsetTop - 55];
   /* 換卡片才跳一次：從目前畫面上的位置起跳，拋物線落地，落地時壓一下 */
   const to = (c, jump = true) => {
@@ -54,6 +70,7 @@ export function setupPin(root) {
         { offset: 1, transform: `translate(${nx}px,${ny}px) rotate(0deg) scale(1,1)` },
       );
       an = p.animate(k, { duration: Math.min(720, 430 + d * 0.35) });
+      widen();
     }
     cur = c;
     X = nx;
@@ -87,7 +104,7 @@ export function setupPin(root) {
       go(e.target.closest('.card'));
       const r = g.getBoundingClientRect(),
         dx = e.clientX - r.left - X - 23,
-        dy = e.clientY - r.top - Y - 19,
+        dy = e.clientY - r.top - Y - 20,
         l = Math.hypot(dx, dy) || 1,
         n = Math.min(2.5, l / 18);
       look.style.transform = `translate(${(dx / l) * n}px,${(dy / l) * n}px)`;
