@@ -1,0 +1,71 @@
+/* 這天想去哪：點點底，標題深藍滿版；結果小卡用圖示分「沒問題／還要確認／參考」 */
+.ck .hero {
+  color: #fff;
+  padding: clamp(34px, 5vw, 64px) 0 !important;
+  border-image: conic-gradient(var(--ink) 0 0) fill 0/0/0 100vw;
+}
+.ck .hero h1 {
+  font-weight: 900;
+  font-size: clamp(46px, 8vw, 120px);
+  line-height: 1.1;
+}
+.ck .hero p {
+  font-weight: 400;
+  font-size: clamp(18px, 1.6vw, 23px);
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.it {
+  position: relative;
+  display: block;
+  padding-left: 32px;
+}
+.it::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.2em;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--ink) 50%/16px no-repeat;
+}
+.it.ok::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l5 5 9-11'/%3E%3C/svg%3E");
+}
+.it.todo::before {
+  background-color: var(--orange);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23132F78' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7.500 8.200a4.600 4.600 0 119 .9c0 3-4.500 3.200-4.500 6M12 20.500v.01'/%3E%3C/svg%3E");
+}
+.it.info::before {
+  background-color: #fff;
+  box-shadow: inset 0 0 0 1.8px var(--ink);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F4DB8' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 11v8M12 5v.01'/%3E%3C/svg%3E");
+}
+.it.no::before {
+  background-color: #8c9bbd;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E");
+}
+.it.info {
+  width: auto;
+}
+.chk .todo {
+  font-weight: 700;
+}
+.legend {
+  font-weight: 500;
+  color: var(--ink);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  font-size: 16px;
+}
+.cks {
+  display: grid;
+  gap: 14px;
+}

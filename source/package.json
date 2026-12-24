@@ -1,0 +1,9 @@
+{
+  "name": "chillnali",
+  "private": true,
+  "description": "Chill Nali 趣哪裡：合併和縮小 CSS、JavaScript 用的工具",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3"
+  }
+}

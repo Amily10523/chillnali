@@ -1,0 +1,40 @@
+/* 跑馬燈標題 */
+.mq {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  overflow: hidden;
+  background: var(--ink);
+  padding: clamp(10px, 2vw, 24px) 0 clamp(26px, 4vw, 48px);
+}
+.mq div {
+  display: flex;
+  width: max-content;
+  animation: mq 46s linear infinite;
+  will-change: transform;
+}
+.mq h1,
+.mq span {
+  flex: none;
+  font-size: clamp(76px, 14vw, 176px);
+  font-weight: 900;
+  line-height: 1.12;
+  white-space: nowrap;
+  padding-right: 0.32em;
+  color: var(--ink);
+  -webkit-text-stroke: 6px #fff;
+  paint-order: stroke fill;
+  letter-spacing: 0.01em;
+}
+.mq em {
+  font-style: normal;
+  color: var(--orange);
+}
+@keyframes mq {
+  to {
+    transform: translateX(-50%);
+  }
+}
+/* 活動頁重複的名稱用 CSS 畫，網頁文字裡就只有一份 */
+.mq span[data-t]::before {
+  content: attr(data-t);
+}

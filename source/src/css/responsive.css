@@ -1,0 +1,135 @@
+/* 頁尾，以及各尺寸螢幕的調整 */
+footer {
+  background: var(--ink);
+  color: #fff;
+  padding: 34px 0 48px;
+  font-size: 15px;
+}
+footer .wrap {
+  display: grid;
+  gap: 10px;
+}
+footer .row {
+  gap: 6px 20px;
+}
+@media (max-width: 820px) {
+  .two,
+  .filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .filters input {
+    order: -1;
+    min-height: 50px;
+  }
+  .mq h1,
+  .mq span {
+    -webkit-text-stroke-width: 4px;
+  }
+  nav.main .btn {
+    padding: 6px 14px;
+  }
+}
+@media (min-width: 1500px) {
+  .num {
+    height: 84px;
+  }
+  .num .fl {
+    flex-basis: 54px;
+  }
+  .num .fl u {
+    font-size: 64px;
+  }
+  .board {
+    padding: 28px;
+  }
+  .face {
+    height: 224px;
+  }
+}
+@media (max-width: 820px) {
+  .under {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .board .count {
+    order: -1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+}
+@media (max-width: 620px) {
+  .lead {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .board {
+    padding: 16px;
+    gap: 16px;
+  }
+  .flaps {
+    height: 120px;
+    gap: 6px;
+  }
+  .num {
+    height: 54px;
+  }
+  .num .fl {
+    flex-basis: 36px;
+  }
+  .num .fl u {
+    font-size: 42px;
+  }
+  .intro {
+    display: contents;
+  }
+  .lead h2 {
+    order: -3;
+  }
+  .lead p {
+    order: -2;
+  }
+  .picks {
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 6px;
+    margin: 0;
+  }
+  .picks a,
+  .picks li:last-child a {
+    justify-content: center;
+    min-height: 48px;
+    padding: 4px;
+    border: var(--line);
+    border-radius: 99px;
+    background: #fff;
+  }
+  .picks .now,
+  .picks li:last-child .now {
+    background: var(--peach);
+    padding: 4px;
+  }
+  .picks b {
+    font-size: 18px;
+  }
+  .picks span {
+    display: none;
+  }
+}
+@media (max-width: 620px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 54px;
+  }
+  .face {
+    height: 172px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

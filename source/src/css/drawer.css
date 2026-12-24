@@ -1,0 +1,218 @@
+/* 左側拉籤和滑出的更多篩選 */
+/* 固定在畫面左邊的拉籤，捲動時位置不變 */
+.tab {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  z-index: 40;
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+  width: 28px;
+  padding: 12px 0 11px;
+  margin-top: -44px;
+  border: 1.4px solid var(--ink);
+  border-left: 0;
+  border-radius: 0 10px 10px 0;
+  background: #fff;
+  color: #1f4db8;
+  touch-action: pan-y;
+  transition:
+    width 0.2s,
+    background-color 0.2s;
+  animation: tug 0.5s ease-in-out 1.4s;
+}
+.tab::after {
+  content: '';
+  position: absolute;
+  inset: -6px -14px -6px 0;
+}
+.tab svg {
+  display: none;
+}
+.tab span {
+  writing-mode: vertical-rl;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1;
+}
+.tab i {
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 2px 2px 0 0;
+  transform: translateX(-1px) rotate(45deg);
+}
+.tab small {
+  display: grid;
+  place-items: center;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #1f4db8;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1;
+}
+.tab small[hidden] {
+  display: none;
+}
+.more small {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 99px;
+  background: var(--orange);
+  color: var(--deep) !important;
+  font-weight: 700;
+}
+.more [hidden] {
+  display: none;
+}
+@keyframes tug {
+  50% {
+    transform: translateX(5px);
+  }
+}
+@media (hover: hover) {
+  .tab:hover {
+    width: 34px;
+    background: var(--sky);
+  }
+}
+@media (max-width: 720px) {
+  .tab {
+    width: 22px;
+  }
+  .tab::after {
+    inset: -8px -12px -8px 0;
+  }
+}
+#drawer {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: min(500px, 90vw);
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0 24px 24px 0;
+  overflow: hidden;
+  background: #fff;
+  color: var(--ink);
+}
+#drawer[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  animation: din 0.32s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+#drawer.out {
+  animation: dout 0.22s ease-in forwards;
+}
+#drawer::backdrop {
+  background: #132f7880;
+  animation: fade 0.3s;
+}
+#drawer.out::backdrop {
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+@keyframes din {
+  from {
+    transform: translateX(-100%);
+  }
+}
+@keyframes dout {
+  to {
+    transform: translateX(-100%);
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+.dh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  background: var(--ink);
+  color: #fff;
+}
+.dh h2 {
+  font-size: 30px;
+  font-weight: 900;
+}
+.dh .btn {
+  width: 46px;
+  padding: 0;
+  background: transparent;
+  color: #fff;
+  border-color: #fff;
+}
+.dh .btn:hover {
+  background: #fff;
+  color: var(--ink);
+}
+.db {
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 6px 24px 28px;
+}
+.db h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 22px 0 10px;
+}
+.df {
+  display: flex;
+  gap: 10px;
+  padding: 14px 24px;
+  border-top: 1.4px dashed var(--ink);
+}
+.df .go2 {
+  flex: 1;
+  background: var(--ink);
+  color: #fff;
+}
+.df .go2:hover {
+  background: var(--orange);
+  color: var(--deep);
+}
+#drawer.nav .df,
+#drawer.nav .hm {
+  display: none;
+}
+html:has(#drawer[open]) {
+  overflow: hidden;
+}
+.ev #drawer {
+  --line: 1.4px solid var(--ink);
+  --mute: #566891;
+}
+.ev #drawer .db .chip {
+  color: var(--ink);
+}
+.ev #drawer .db .chip:hover {
+  background: var(--ink);
+  color: #fff;
+}
+#drawer .db .chip small {
+  color: #c84e00;
+  font-size: 15px;
+  font-weight: 700;
+}
+#drawer .db .chip:hover small,
+#drawer .db .chip[aria-pressed='true'] small {
+  color: #ffb88a;
+}
+.ev .tab,
+.ck .tab {
+  display: none;
+}

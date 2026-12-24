@@ -1,0 +1,116 @@
+/* 日曆 */
+.chip.cal::before {
+  content: '';
+  width: 18px;
+  height: 18px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='3'/%3E%3Cpath d='M3 10h18M8 2v5M16 2v5'/%3E%3C/svg%3E")
+    50% / contain no-repeat;
+}
+#cal {
+  display: grid;
+  gap: 16px;
+  justify-self: start;
+  width: min(100%, 780px);
+  padding: 20px;
+  border: var(--line);
+  border-radius: 20px;
+  background: #fff;
+}
+.calh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: center;
+}
+.calh .btn {
+  flex: none;
+  width: 46px;
+  padding: 0;
+  font-size: 24px;
+}
+.btn:disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+.done {
+  justify-self: end;
+}
+.mons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+.mon h3 {
+  font-size: 19px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  text-align: center;
+}
+.days7 {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  row-gap: 4px;
+  text-align: center;
+}
+.days7 span {
+  font-size: 15px;
+  color: var(--mute);
+}
+.days7 button {
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 99px;
+  background: none;
+  font:
+    500 18px Fredoka,
+    sans-serif;
+}
+.days7 button:disabled {
+  color: #a9b6d3;
+  cursor: default;
+}
+.days7 .now {
+  box-shadow: inset 0 0 0 1.4px var(--orange);
+}
+.days7 .in,
+.days7 .pre {
+  background: var(--sky);
+  border-radius: 0;
+}
+.days7 .s {
+  border-radius: 99px 0 0 99px;
+}
+.days7 .e {
+  border-radius: 0 99px 99px 0;
+}
+.days7 .s.e {
+  border-radius: 99px;
+}
+.days7 .s,
+.days7 .e {
+  background: var(--ink);
+  color: #fff;
+}
+@media (hover: hover) {
+  .days7 button:not(:disabled):hover {
+    background: var(--orange);
+    color: var(--deep);
+  }
+}
+.day.rng b {
+  font-size: clamp(42px, 8vw, 72px);
+}
+@media (max-width: 620px) {
+  #cal {
+    padding: 14px;
+  }
+  .mons {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mon + .mon {
+    display: none;
+  }
+}

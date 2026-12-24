@@ -1,0 +1,108 @@
+/* 活動頁：整頁深藍配白字，排版左邊重點、右邊來源和行程 */
+.ev {
+  --bg: #1f4db8;
+  --mute: #cbd9f8;
+  --line: 1.4px solid #fff;
+  color: #fff;
+  background-image: none;
+}
+.ev header {
+  border-bottom: var(--line);
+}
+.ev .btn,
+.ev .chip {
+  background: transparent;
+  color: #fff;
+}
+.ev .btn:hover,
+.ev .chip:hover,
+.ev .btn[aria-pressed='true'] {
+  background: #fff;
+  color: var(--ink);
+}
+.ev header .btn.hot:not(:hover) {
+  background: var(--orange);
+  color: var(--deep);
+  border-color: var(--orange);
+}
+.ev .side .near:hover {
+  background: #ffffff1f;
+}
+.ev footer {
+  background: #fff;
+  color: var(--ink);
+}
+.ev footer :focus-visible {
+  outline-color: var(--ink);
+}
+/* 標題區：滿版白底藍字，大字跑馬呼應首頁；完整活動名稱固定寫在表格第一列 */
+.ev .crumb,
+.ev .hero {
+  --mute: #566891;
+  --line: 1.4px solid var(--ink);
+  color: var(--ink);
+}
+.ev .crumb {
+  padding-top: 26px;
+  border-image: conic-gradient(#fff 0 0) fill 0/0/0 100vw;
+}
+.ev .hero {
+  margin-top: -18px;
+  padding: 0 0 clamp(28px, 3.6vw, 48px);
+  border-image: conic-gradient(#fff 0 0) fill 0/0/18px 100vw 0;
+}
+.ev .hero h1 {
+  font-size: clamp(32px, 4.5vw, 84px);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.ev .hero p {
+  font-weight: 400;
+}
+.ev .hero {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ev .hero .mq {
+  background: none;
+  padding: 0;
+}
+.ev .hero .mq h1,
+.ev .hero .mq span {
+  font-size: clamp(60px, 10vw, 150px);
+  line-height: 1.2;
+  white-space: nowrap;
+  padding-right: 0.6em;
+  color: #fff;
+  -webkit-text-stroke: 6px var(--ink);
+}
+.evname {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 820px) {
+  .ev .hero .mq h1,
+  .ev .hero .mq span {
+    -webkit-text-stroke-width: 4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ev .hero .mq {
+    width: auto;
+    margin: 0;
+  }
+  .ev .hero .mq div {
+    width: auto;
+  }
+  .ev .hero .mq span {
+    display: none;
+  }
+  .ev .hero .mq h1 {
+    flex: 1;
+    white-space: normal;
+    font-size: clamp(32px, 4.5vw, 84px);
+    padding: 0;
+  }
+}

@@ -1,0 +1,199 @@
+/* 直式票券：上半是票面，下緣沿虛線撕開 */
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 58px 24px;
+  padding-top: 58px;
+}
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.go {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border: var(--line);
+  border-bottom: 1.4px dashed var(--ink);
+  border-radius: 16px 16px 10px 10px;
+  background: #fff;
+  text-decoration: none;
+  overflow: hidden;
+}
+.face {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 204px;
+  padding: 44px 18px 14px;
+  border-bottom: var(--line);
+  container-type: inline-size;
+  background: var(--ink);
+  transition: background-color 0.2s;
+}
+.word {
+  font-size: min(84px, calc(92cqw / max(var(--u), 2.6)));
+  font-weight: 900;
+  line-height: 1.08;
+  text-align: center;
+  color: #fff;
+  -webkit-text-stroke: 3px var(--ink);
+  paint-order: stroke fill;
+  transition: transform 0.4s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+.tags {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 99px;
+  padding: 3px 12px;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 500;
+  background: #fff;
+  color: var(--deep);
+  box-shadow: inset 0 0 0 1.4px var(--ink);
+  white-space: nowrap;
+}
+.tag.st:not(.s-ending):not(.s-ended) {
+  display: none;
+}
+.s-ending {
+  background: var(--orange);
+  box-shadow: inset 0 0 0 1.4px var(--deep);
+}
+.r-free {
+  background: var(--yellow);
+}
+.r-ticket,
+.r-book {
+  background: var(--sky);
+}
+.card:hover .s-ending,
+.lit .s-ending {
+  background: var(--deep);
+  color: #fff;
+}
+/* 類型：形狀統一，用一顆小色點分辨；篩選按鈕用同樣的色點當圖例 */
+.ty::before,
+.chip[class*='dot-']::before {
+  content: '';
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--d);
+  box-shadow: 0 0 0 1.5px #fff;
+}
+.ty-ex,
+.dot-exhibition {
+  --d: var(--ink);
+}
+.ty-pop,
+.dot-popup {
+  --d: var(--orange);
+}
+.ty-cafe,
+.dot-cafe {
+  --d: #ee7fa6;
+}
+.ty-con,
+.dot-convention {
+  --d: #2bae9b;
+}
+.t {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 18px 18px;
+}
+.go h3 {
+  font-size: 20px;
+  line-height: 1.4;
+}
+.when {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 15px;
+  color: var(--mute);
+}
+.when time {
+  white-space: nowrap;
+}
+.when time b {
+  font:
+    500 26px/1 Fredoka,
+    sans-serif;
+  color: var(--ink);
+}
+.when .where {
+  text-align: right;
+}
+.stub {
+  min-height: 54px;
+  border: var(--line);
+  border-top: 0;
+  border-radius: 10px 10px 16px 16px;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 500;
+  font-size: 16px;
+  transform-origin: 0 0;
+  transition:
+    transform 0.4s cubic-bezier(0.2, 1.2, 0.3, 1),
+    background-color 0.2s;
+}
+.stub[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+.lit .stub:not([aria-pressed='true']) {
+  background: var(--sky);
+}
+.lit .face,
+.card:focus-within .face {
+  background: var(--orange);
+}
+@media (hover: hover) {
+  .card:hover .face {
+    background: var(--orange);
+  }
+  .card:hover .word {
+    transform: scale(1.06) rotate(-3deg);
+  }
+  .card:hover .stub {
+    transform: translateY(5px) rotate(3deg);
+  }
+  .card:hover .stub:not([aria-pressed='true']) {
+    background: var(--sky);
+  }
+  .card .stub:not([aria-pressed='true']):hover {
+    background: var(--ink);
+    color: #fff;
+  }
+  .stub[aria-pressed='true']:hover {
+    background: var(--deep);
+  }
+}
+.on .stub,
+.card.on:hover .stub {
+  transform: translateY(9px) rotate(4deg);
+}
+.ended {
+  opacity: 0.5;
+}

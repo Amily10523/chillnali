@@ -1,0 +1,111 @@
+/* 內頁共用：麵包屑、標題區、表格、問答 */
+.crumb {
+  font-size: 15px;
+  padding-top: 34px;
+}
+.crumb span {
+  color: var(--mute);
+}
+.hero {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+  padding-top: 6px;
+}
+main > .wrap > .hero:first-child,
+#view > .hero:first-child {
+  padding-top: 44px;
+}
+.hero p {
+  font-size: 19px;
+  font-weight: 300;
+  max-width: 38em;
+}
+.two {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(300px, 26vw, 420px);
+  gap: clamp(28px, 4vw, 72px);
+  align-items: start;
+}
+.two .stack {
+  gap: 30px;
+}
+.answer {
+  background: var(--ink);
+  color: #fff;
+  border: var(--line);
+  border-radius: 12px;
+  padding: 20px 24px;
+  font-size: 20px;
+  line-height: 1.65;
+}
+.info {
+  width: 100%;
+  border-collapse: collapse;
+}
+.info th,
+.info td {
+  text-align: left;
+  vertical-align: top;
+  padding: 12px 0;
+  border-bottom: var(--line);
+}
+.info tr:first-child > * {
+  border-top: var(--line);
+}
+.info th {
+  width: 5.6em;
+  font-weight: 400;
+  color: var(--mute);
+}
+.qa {
+  display: grid;
+  gap: 22px;
+}
+.qa h2 {
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+.src {
+  font-size: 15px;
+  color: var(--mute);
+}
+.side {
+  display: grid;
+  gap: 8px;
+}
+.side h2 {
+  margin: 12px 0 2px;
+}
+.side .near {
+  display: block;
+  padding: 10px 0;
+  border-top: var(--line);
+  text-decoration: none;
+}
+.side .near:hover {
+  background: var(--sun);
+}
+.side .near small {
+  display: block;
+  font-size: 15px;
+  color: var(--mute);
+}
+.day {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  align-items: baseline;
+}
+.day b {
+  font:
+    500 72px/1 Fredoka,
+    sans-serif;
+}
+.day span {
+  font-size: 20px;
+}
+.where {
+  color: var(--mute);
+  font-size: 15px;
+}
