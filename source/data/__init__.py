@@ -20,7 +20,7 @@ FEATURED = [
     "pokemon-craft-exhibition-songshan-2027",
 ]
 
-DEFAULTS = {"bonus": "", "closed": [], "official": False, "note": ""}
+DEFAULTS = {"bonus": "", "closed": [], "official": False, "note": "", "hold": ""}
 # 每個檔案最後整理的日期；單檔活動重新核對過，就在那一檔加上 "checked"
 FILES = [
     (events_huashan, "2026-12-25"),
@@ -31,4 +31,10 @@ FILES = [
     (events_cafes, "2026-12-25"),
     (events_museums, "2026-12-25"),
 ]
-EVENTS = [{**DEFAULTS, "checked": day, **e} for f, day in FILES for e in f.EVENTS]
+ALL = [{**DEFAULTS, "checked": day, **e} for f, day in FILES for e in f.EVENTS]
+
+# 有 "hold"（原因）的活動先不上架：頁面、篩選和搜尋都不會出現
+EVENTS = [e for e in ALL if not e["hold"]]
+HOLD = [e for e in ALL if e["hold"]]
+VENUES = {k: v for k, v in VENUES.items() if any(e["venue"] == k for e in EVENTS)}
+IPS = {k: v for k, v in IPS.items() if any(e["ip"] == k for e in EVENTS)}

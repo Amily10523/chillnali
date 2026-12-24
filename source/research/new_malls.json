@@ -1,0 +1,788 @@
+[
+ {
+  "name": "9090 × 吉伊卡哇 第二彈 台北快閃店",
+  "word": "吉伊卡哇",
+  "type": "popup",
+  "ip_name": "吉伊卡哇",
+  "ip_intro": "日本插畫家 Nagano 筆下的可愛小生物漫畫",
+  "venue_name": "LaLaport 南港",
+  "venue_short": "LaLaport 南港",
+  "district": "南港區",
+  "address": "台北市南港區經貿二路131號",
+  "mrt": "來源未寫",
+  "spot": "6樓",
+  "start": "2027-01-22",
+  "end": "2027-01-31",
+  "hours": "週日至週四 11:00–21:30；週五、六 11:00–22:00",
+  "rule": "book",
+  "price": "來源未寫",
+  "entry": "LINE 抽籤或登記，現場不能排隊",
+  "hi": [
+   "辣妹風造型新增豹紋睡衣與白肌版本",
+   "商品有限購，吊飾最多 4 隻"
+  ],
+  "bonus": "",
+  "note": "第一階段抽籤已於 12/16 公布；入場要帶登記時的證件正本",
+  "closed": [],
+  "src": [
+   [
+    "TVBS",
+    "https://news.tvbs.com.tw/life/4062914"
+   ],
+   [
+    "玩具人",
+    "https://www.toy-people.com/?p=117443"
+   ],
+   [
+    "蘋果仁",
+    "https://applealmond.com/posts/334925"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "第二階段報名是否還有名額未確認；未開到主辦官方頁"
+ },
+ {
+  "name": "NIJISANJI EN Welcome home, boys! POP UP STORE in 台北!",
+  "word": "彩虹社EN",
+  "type": "popup",
+  "ip_name": "彩虹社 NIJISANJI EN",
+  "ip_intro": "日本 VTuber 經紀品牌彩虹社的英語團隊",
+  "venue_name": "松山文創園區",
+  "venue_short": "松菸",
+  "district": "信義區",
+  "address": "台北市信義區光復南路133號",
+  "mrt": "來源未寫",
+  "spot": "藝異空間 S102（南向製菸工廠1樓）",
+  "start": "2027-01-01",
+  "end": "2027-01-10",
+  "hours": "1/1 12:00–19:00；平日 11:00–18:30；假日 10:00–19:00",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場，人多時發整理券",
+  "hi": [
+   "七位成員換上居家服造型",
+   "10 秒撈寶石小遊戲，每次 180 元"
+  ],
+  "bonus": "單筆每滿 1,100 元送隨機壓克力吊飾",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=316844"
+   ],
+   [
+    "Asia Popups",
+    "https://asiapopups.com/taipei/"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "未開到主辦官方頁"
+ },
+ {
+  "name": "台北捷運寶可夢 30 週年快閃店",
+  "word": "寶可夢",
+  "type": "popup",
+  "ip_name": "寶可夢",
+  "ip_intro": "收服與對戰怪獸的日本遊戲與動畫",
+  "venue_name": "捷運忠孝復興站 捷運商品館",
+  "venue_short": "忠孝復興站",
+  "district": "來源未寫",
+  "address": "來源未寫",
+  "mrt": "忠孝復興站",
+  "spot": "文湖線大廳層（付費區內）",
+  "start": "2026-12-10",
+  "end": "2027-02-27",
+  "hours": "每日 12:30–19:30",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "在付費區內，需刷卡進站",
+  "hi": [
+   "2 號出口閘門換上皮卡丘塗裝",
+   "館內有初代皮卡丘大型造景"
+  ],
+  "bonus": "消費送皮卡丘貼紙，送完為止",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "Pokémon Hubs",
+    "https://pokemonhubs.com/news/pokemon-30th-anniversary-taipei-metro-pop-up-store/"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "日期只開到一個來源，未開到捷運公司公告"
+ },
+ {
+  "name": "《宅一番》威秀影城快閃店 台北京站",
+  "word": "宅一番",
+  "type": "popup",
+  "ip_name": "藥師少女的獨語、名偵探光之美少女",
+  "ip_intro": "宅一番是動漫周邊品牌，這檔主打兩部動畫",
+  "venue_name": "台北京站威秀影城",
+  "venue_short": "京站威秀",
+  "district": "大同區",
+  "address": "台北市大同區市民大道一段209號5樓",
+  "mrt": "來源未寫",
+  "spot": "5樓",
+  "start": "2026-12-22",
+  "end": "2027-02-14",
+  "hours": "週一至週四 12:00–20:00；週五至週日 11:30–20:30",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "超過 50 款全新周邊",
+   "藥師少女與光之美少女主題商品"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=316807"
+   ],
+   [
+    "Asia Popups",
+    "https://asiapopups.com/taipei/"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "來源沒寫是否需要電影票才能進店"
+ },
+ {
+  "name": "宅一番 R79 盲抽快閃店",
+  "word": "宅一番",
+  "type": "popup",
+  "ip_name": "多部動漫（咒術迴戰、排球少年!! 等）",
+  "ip_intro": "宅一番的盲抽與卡牌周邊，集合多部動漫",
+  "venue_name": "誠品R79",
+  "venue_short": "誠品R79",
+  "district": "大同區",
+  "address": "台北市大同區南京西路16號B1",
+  "mrt": "中山站、雙連站",
+  "spot": "中山地下書街",
+  "start": "2026-11-05",
+  "end": "2027-01-24",
+  "hours": "每日 11:00–21:30",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "約 30 部作品的盲抽商品",
+   "約 20 部作品的卡牌"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "4Gamers",
+    "https://www.4gamers.com.tw/news/detail/83110/ippopupstore-r79-20261105"
+   ],
+   [
+    "Asia Popups",
+    "https://asiapopups.com/taipei/"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "來源沒寫入場費用"
+ },
+ {
+  "name": "TOHO Special POP-UP STORE 東寶快閃店",
+  "word": "哥吉拉",
+  "type": "popup",
+  "ip_name": "哥吉拉",
+  "ip_intro": "日本東寶的經典怪獸電影角色",
+  "venue_name": "LaLaport 南港",
+  "venue_short": "LaLaport 南港",
+  "district": "南港區",
+  "address": "台北市南港區經貿二路131號",
+  "mrt": "來源未寫",
+  "spot": "B1F 迷你廣場",
+  "start": "2026-09-24",
+  "end": "2027-01-04",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "巨型哥吉拉會噴煙，背部發藍光",
+   "另有葬送的芙莉蓮、咒術迴戰等周邊"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "GameBase",
+    "https://news.gamebase.com.tw/news/detail/99441478"
+   ],
+   [
+    "udn 旅遊",
+    "https://travel.udn.com/travel/story/7160/9845125"
+   ],
+   [
+    "LaLaport 南港官網（列有店名，未寫日期）",
+    "https://www.mitsui-shopping-park.com.tw/lalaport/nangang/tw/news_list.html?type=0"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "官網列表只看到店名，日期來自媒體"
+ },
+ {
+  "name": "霍格華茲｜冬日盛宴限定店 台北場",
+  "word": "哈利波特",
+  "type": "popup",
+  "ip_name": "哈利波特",
+  "ip_intro": "英國魔法學校小說與電影",
+  "venue_name": "遠東 Garden City（台北大巨蛋）",
+  "venue_short": "遠東 Garden City",
+  "district": "信義區",
+  "address": "來源未寫",
+  "mrt": "來源未寫",
+  "spot": "7樓",
+  "start": "2026-12-11",
+  "end": "2027-01-03",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "覆雪霍格華茲城堡造景",
+   "滿額可體驗火漆印寄信"
+  ],
+  "bonus": "單筆滿 699 元送明信片，滿 1,000 元送年曆",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/hot/362854"
+   ],
+   [
+    "Asia Popups",
+    "https://asiapopups.com/taipei/"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "營業時間與入場方式未寫"
+ },
+ {
+  "name": "《復仇者聯盟：末日崛起》英雄回歸主題快閃店",
+  "word": "復仇者聯盟",
+  "type": "popup",
+  "ip_name": "復仇者聯盟",
+  "ip_intro": "漫威超級英雄電影系列",
+  "venue_name": "台北大巨蛋秀泰影城",
+  "venue_short": "大巨蛋秀泰",
+  "district": "信義區",
+  "address": "來源未寫",
+  "mrt": "來源未寫",
+  "spot": "2樓售票大廳",
+  "start": "2026-12-05",
+  "end": "2027-01-10",
+  "hours": "平日 11:00–22:00；假日 10:30–22:00",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "寬 5 公尺末日王座",
+   "1:1 末日博士雕像"
+  ],
+  "bonus": "憑電影票根單筆滿 999 元送 A3 海報",
+  "note": "坐王座拍照要當日店內消費發票，食尚玩家寫 12/27 前",
+  "closed": [],
+  "src": [
+   [
+    "NOWnews",
+    "https://www.nownews.com/news/6900935"
+   ],
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/hot/362971"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "王座拍照可能只到 12/27，兩則報導寫法不同"
+ },
+ {
+  "name": "2026 野獸國年度展 × HOT TOYS 主題特展",
+  "word": "野獸國",
+  "type": "exhibition",
+  "ip_name": "漫威等授權角色",
+  "ip_intro": "野獸國與 Hot Toys 是做電影、動漫角色公仔的品牌",
+  "venue_name": "三創生活園區",
+  "venue_short": "三創",
+  "district": "中正區",
+  "address": "台北市中正區市民大道三段2號",
+  "mrt": "來源未寫",
+  "spot": "1樓 十二立方",
+  "start": "2026-12-12",
+  "end": "2027-01-12",
+  "hours": "週日至週四 11:00–21:30；週五、六 11:00–22:00",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "末日博士 1:1 真人比例雕像",
+   "首次公開人偶開發過程"
+  ],
+  "bonus": "單筆滿 2,500 元送帆布提袋",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "T客邦",
+    "https://www.techbang.com/posts/135645-beast-kingdom-hot-toys-doctor-doom-avengers-exhibition"
+   ],
+   [
+    "NOWnews",
+    "https://www.nownews.com/news/6900935"
+   ],
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/hot/362971"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "是否免費入場未寫"
+ },
+ {
+  "name": "《Where's Wally? 威利在哪裡?》台北跨年快閃店",
+  "word": "威利在哪裡",
+  "type": "popup",
+  "ip_name": "威利在哪裡",
+  "ip_intro": "在擁擠畫面裡找紅白條紋威利的英國繪本",
+  "venue_name": "信義香堤大道",
+  "venue_short": "香堤大道",
+  "district": "信義區",
+  "address": "來源未寫",
+  "mrt": "市政府站",
+  "spot": "香堤大道廣場",
+  "start": "2026-12-22",
+  "end": "2027-01-17",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "三座會發光的立體大繪本",
+   "圍巾、變色杯、野餐墊等限定商品"
+  ],
+  "bonus": "",
+  "note": "12/31 晚間信義區有交通管制",
+  "closed": [],
+  "src": [
+   [
+    "欣旅遊",
+    "https://travel.yam.com/article/141998"
+   ],
+   [
+    "NOWnews",
+    "https://www.nownews.com/news/6902822"
+   ],
+   [
+    "Asia Popups",
+    "https://asiapopups.com/taipei/"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "1/17 是展區結束日，商店是否同天收未明寫；開始日有 12/17、12/22 兩種說法"
+ },
+ {
+  "name": "PICOCICI 三麗鷗「愈見新光」快閃活動",
+  "word": "三麗鷗",
+  "type": "popup",
+  "ip_name": "三麗鷗",
+  "ip_intro": "Hello Kitty、酷洛米等角色的日本品牌",
+  "venue_name": "台北地下街",
+  "venue_short": "台北地下街",
+  "district": "來源未寫",
+  "address": "來源未寫",
+  "mrt": "台北車站",
+  "spot": "第12廣場（近 Y3 出口）",
+  "start": "2026-12-07",
+  "end": "2027-01-18",
+  "hours": "週日至週四 11:00–20:00；週五、六 11:00–21:00",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "靠近手機會發光的閃寵豆",
+   "1000% 巨型 Hello Kitty 每日限量"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "窩客島",
+    "https://www.walkerland.com.tw/subject/view/425910"
+   ],
+   [
+    "KEEDAN",
+    "https://keedan.com/track/2026/11/24/taipei-popup-stores-markets-2026-december/"
+   ],
+   [
+    "Asia Popups",
+    "https://asiapopups.com/taipei/"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "開始日取自 Asia Popups，其他來源只寫即日起"
+ },
+ {
+  "name": "貓的抱抱 聖誕快閃 南港站",
+  "word": "貓的抱抱",
+  "type": "popup",
+  "ip_name": "貓的抱抱",
+  "ip_intro": "路遙圓創旗下的貓咪角色",
+  "venue_name": "LaLaport 南港",
+  "venue_short": "LaLaport 南港",
+  "district": "南港區",
+  "address": "台北市南港區經貿二路131號",
+  "mrt": "來源未寫",
+  "spot": "1F 中央廣場",
+  "start": "2026-12-16",
+  "end": "2027-01-14",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "聖誕捲毛貓貓每天限量"
+  ],
+  "bonus": "送聖誕小卡",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "窩客島",
+    "https://www.walkerland.com.tw/subject/view/426034"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "只有一個來源"
+ },
+ {
+  "name": "noodoll「薯到爆大劇院」快閃店",
+  "word": "noodoll",
+  "type": "popup",
+  "ip_name": "noodoll",
+  "ip_intro": "以馬鈴薯等圓滾滾角色走紅的玩偶品牌",
+  "venue_name": "新光三越台北南西店三館",
+  "venue_short": "新光南西三館",
+  "district": "中山區",
+  "address": "台北市中山區南京西路15號",
+  "mrt": "來源未寫",
+  "spot": "1樓（手扶梯旁）",
+  "start": "2026-12-01",
+  "end": "2027-01-04",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "復古電影院造景，每週換主題",
+   "10 款新光三越限定商品"
+  ],
+  "bonus": "每日前 10 名消費送海報",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "udn 女子漾",
+    "https://woman.udn.com/woman/story/123162/9913609"
+   ],
+   [
+    "CTWANT",
+    "https://www.ctwant.com/article/509691/"
+   ],
+   [
+    "KEEDAN",
+    "https://keedan.com/track/2026/11/24/taipei-popup-stores-markets-2026-december/"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "營業時間未寫"
+ },
+ {
+  "name": "WASABI BEAR「天堂不乖 冬日樂園」",
+  "word": "芥末熊",
+  "type": "popup",
+  "ip_name": "WASABI BEAR 芥末熊",
+  "ip_intro": "熊造型的潮玩角色",
+  "venue_name": "新光三越台北南西店一館",
+  "venue_short": "新光南西一館",
+  "district": "中山區",
+  "address": "台北市中山區南京西路12號",
+  "mrt": "來源未寫",
+  "spot": "1樓",
+  "start": "2026-12-14",
+  "end": "2027-01-04",
+  "hours": "依百貨營業時間",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "天使與惡魔主題設計",
+   "限量盲盒與絨毛吊飾"
+  ],
+  "bonus": "滿 1,000 元送絨毛貼紙，滿 1,500 元送圍巾",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "udn 女子漾",
+    "https://woman.udn.com/woman/story/123162/9913609"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "只有一個來源"
+ },
+ {
+  "name": "笑笑羊早餐店！特別營業中",
+  "word": "笑笑羊",
+  "type": "popup",
+  "ip_name": "笑笑羊",
+  "ip_intro": "英國黏土動畫裡的聰明小羊",
+  "venue_name": "新光三越台北信義新天地 A11",
+  "venue_short": "新光三越 A11",
+  "district": "信義區",
+  "address": "來源未寫",
+  "mrt": "來源未寫",
+  "spot": "1F 騎樓廣場",
+  "start": "2026-11-12",
+  "end": "2027-01-04",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "台式早餐店造景，可穿圍裙當店長",
+   "笑笑羊吊飾與聖誕商品"
+  ],
+  "bonus": "",
+  "note": "另有兩站：誠品南西 1F 騎樓廣場（12/1–1/2）、LaLaport 南港 B1（12/10–1/6）",
+  "closed": [],
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/hot/362423"
+   ],
+   [
+    "Asia Popups",
+    "https://asiapopups.com/taipei/"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "每日營業時間未寫"
+ },
+ {
+  "name": "初音未來 POP-UP（BOOKOFF 台灣 1 號店）",
+  "word": "初音未來",
+  "type": "popup",
+  "ip_name": "初音未來",
+  "ip_intro": "唱歌軟體的虛擬歌手角色",
+  "venue_name": "BOOKOFF 台灣 1 號店",
+  "venue_short": "BOOKOFF 西門",
+  "district": "中正區",
+  "address": "台北市中正區延平南路38號1樓",
+  "mrt": "來源未寫",
+  "spot": "1樓",
+  "start": "2026-12-05",
+  "end": "2027-01-10",
+  "hours": "10:00–22:00",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "雪初音、賽車初音等系列商品",
+   "店內有玩偶拍照區"
+  ],
+  "bonus": "滿 800 元且含雪初音商品送購物袋",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "アニメ！アニメ！（官方新聞稿）",
+    "https://animeanime.jp/release/prtimes/20261203/331471.html"
+   ],
+   [
+    "KEEDAN",
+    "https://keedan.com/track/2026/11/24/taipei-popup-stores-markets-2026-december/"
+   ],
+   [
+    "Asia Popups",
+    "https://asiapopups.com/taipei/"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "營業時間取自店家開幕報導"
+ },
+ {
+  "name": "棕色塵埃2 3.5 週年冬季快閃店",
+  "word": "棕色塵埃2",
+  "type": "popup",
+  "ip_name": "棕色塵埃2",
+  "ip_intro": "韓國的奇幻角色扮演手機遊戲",
+  "venue_name": "買動漫台北旗艦店",
+  "venue_short": "買動漫旗艦店",
+  "district": "中正區",
+  "address": "台北市中正區許昌街42號4樓",
+  "mrt": "來源未寫",
+  "spot": "4樓 特展空間",
+  "start": "2026-12-19",
+  "end": "2027-01-03",
+  "hours": "平日 12:00–21:30；六、日 11:00–21:30",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "自由入場，不用預約，限滿 18 歲",
+  "hi": [
+   "大型螢幕與角色立牌拍照區",
+   "3.5 週年紀念周邊"
+  ],
+  "bonus": "",
+  "note": "限 18 歲以上，網站可考慮標示或不收",
+  "closed": [],
+  "src": [
+   [
+    "蕃薯藤新聞",
+    "https://n.yam.com/Article/20261221533065"
+   ],
+   [
+    "Asia Popups",
+    "https://asiapopups.com/taipei/"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": ""
+ },
+ {
+  "name": "Pokémon Center TAIPEI「與你一起 Holiday！」",
+  "word": "寶可夢",
+  "type": "popup",
+  "ip_name": "寶可夢",
+  "ip_intro": "收服與對戰怪獸的日本遊戲與動畫",
+  "venue_name": "Pokémon Center TAIPEI",
+  "venue_short": "寶可夢中心台北",
+  "district": "來源未寫",
+  "address": "來源未寫",
+  "mrt": "來源未寫",
+  "spot": "來源未寫",
+  "start": "2026-12-05",
+  "end": "2027-01-03",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "部分日期要入店整理券",
+  "hi": [
+   "歷代初代夥伴主題貼紙",
+   "聖誕主題店內布置"
+  ],
+  "bonus": "單筆滿 1,500 元送禮卡 4 入",
+  "note": "12/25–27、1/1–1/3 需整理券",
+  "closed": [],
+  "src": [
+   [
+    "寶可夢官網",
+    "https://tw.portal-pokemon.com/topics/post-7017/"
+   ]
+  ],
+  "official": true,
+  "confidence": "medium",
+  "doubt": "這是常設店的檔期活動，不是獨立快閃；官網頁面未寫地址"
+ },
+ {
+  "name": "NICI PIZZA HOUSE 限定開張",
+  "word": "NICI",
+  "type": "popup",
+  "ip_name": "NICI",
+  "ip_intro": "德國的動物絨毛玩偶品牌",
+  "venue_name": "誠品生活松菸",
+  "venue_short": "誠品松菸",
+  "district": "信義區",
+  "address": "來源未寫",
+  "mrt": "來源未寫",
+  "spot": "來源未寫",
+  "start": "2026-12-01",
+  "end": "2027-01-02",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源未寫",
+  "hi": [
+   "松菸禮物節的披薩屋主題企劃"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "誠品官方",
+    "https://meet.eslite.com/tw/tc/news/202610290004"
+   ]
+  ],
+  "official": true,
+  "confidence": "low",
+  "doubt": "官方頁只列名稱與日期，樓層與內容未寫，是否算角色活動請人工判斷"
+ },
+ {
+  "name": "三麗鷗冬日滑雪村 Sanrio Ski Village",
+  "word": "三麗鷗",
+  "type": "exhibition",
+  "ip_name": "三麗鷗",
+  "ip_intro": "Hello Kitty、布丁狗、大耳狗等角色的日本品牌",
+  "venue_name": "遠東 SOGO 台北忠孝館",
+  "venue_short": "SOGO 忠孝館",
+  "district": "來源未寫",
+  "address": "來源未寫",
+  "mrt": "來源未寫",
+  "spot": "1樓戶外廣場，3樓、11樓另有拍照點",
+  "start": "2026-12-03",
+  "end": "",
+  "hours": "來源未寫",
+  "rule": "free",
+  "price": "免費拍照",
+  "entry": "直接參觀",
+  "hi": [
+   "6 組聖誕拍照裝置",
+   "布丁狗雪屋與滑雪纜車"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "udn 旅遊",
+    "https://travel.udn.com/travel/story/7160/9918562"
+   ],
+   [
+    "窩客島",
+    "https://www.walkerland.com.tw/subject/view/425922"
+   ]
+  ],
+  "official": false,
+  "confidence": "low",
+  "doubt": "結束日沒公布，屬耶誕布置，可能年初就撤"
+ }
+]

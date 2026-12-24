@@ -1,0 +1,450 @@
+[
+ {
+  "name": "《戀與製作人》× 凱岩 八週年主題餐廳「愛在霓虹璀璨時」",
+  "word": "戀與製作人",
+  "type": "cafe",
+  "ip_name": "戀與製作人",
+  "ip_intro": "可以和多位男主角談戀愛的手機遊戲。",
+  "venue_name": "凱岩咖啡 Cayenne Café 忠孝店",
+  "venue_short": "凱岩忠孝店",
+  "district": "大安區",
+  "address": "台北市大安區忠孝東路四段205巷7弄7號1樓",
+  "mrt": "忠孝敦化",
+  "spot": "1樓",
+  "start": "2026-12-03",
+  "end": "2027-01-17",
+  "hours": "11:00–20:30（最後供餐 20:00）",
+  "rule": "book",
+  "price": "每人低消 300 元，另收 10% 服務費",
+  "entry": "全預約制，線上不能訂當天",
+  "hi": [
+   "點角色主餐送餐墊紙和胖寶寶插卡",
+   "打卡送珠光明信片"
+  ],
+  "bonus": "周邊消費達門檻送貼紙包，門檻金額來源未寫",
+  "note": "每組限 90 分鐘，訂位保留 10 分鐘，只能內用",
+  "closed": [],
+  "src": [
+   [
+    "凱岩官網最新消息",
+    "https://www.cayenne-cafe.com.tw/news.aspx"
+   ],
+   [
+    "凱岩官網首頁",
+    "https://www.cayenne-cafe.com.tw/"
+   ],
+   [
+    "Paradaily",
+    "https://news.para-daily.com/2026/12/03/mr-love-queens-choice-cayenne-cafe-collab-1130/"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": "營業時間是店家平常時間，聯名期間有無調整未寫。"
+ },
+ {
+  "name": "《IDOLiSH7-偶像星願-》「共鳴的阿爾卡之歌：序章」快閃店",
+  "word": "偶像星願",
+  "type": "popup",
+  "ip_name": "IDOLiSH7-偶像星願-",
+  "ip_intro": "以男子偶像團體為主角的手機遊戲與動畫。",
+  "venue_name": "凱岩咖啡 Cayenne Café 永康店",
+  "venue_short": "凱岩永康店",
+  "district": "大安區",
+  "address": "台北市大安區金華街243巷27號1樓",
+  "mrt": "東門",
+  "spot": "1樓",
+  "start": "2026-12-10",
+  "end": "2027-01-10",
+  "hours": "11:00–20:00",
+  "rule": "free",
+  "price": "免費入店，依商品計價",
+  "entry": "不用預約，直接進店",
+  "hi": [
+   "賣日本官方周邊，有立牌、徽章和明信片",
+   "已取消限購"
+  ],
+  "bonus": "",
+  "note": "只賣周邊，沒有主題餐點和消費特典",
+  "closed": [],
+  "src": [
+   [
+    "凱岩官網最新消息",
+    "https://www.cayenne-cafe.com.tw/news.aspx"
+   ],
+   [
+    "凱岩官網首頁",
+    "https://www.cayenne-cafe.com.tw/"
+   ],
+   [
+    "凱岩咖啡官方 Threads",
+    "https://www.threads.com/@cayennecafetw"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": ""
+ },
+ {
+  "name": "《櫻蘭高校男公關部》20 週年 × FANFANS CAFÉ",
+  "word": "櫻蘭高校",
+  "type": "cafe",
+  "ip_name": "櫻蘭高校男公關部",
+  "ip_intro": "女高中生誤闖貴族學校男公關部的愛情喜劇動漫。",
+  "venue_name": "FANFANS CAFÉ 粉粉主題餐廳 台北西門店",
+  "venue_short": "粉粉西門店",
+  "district": "萬華區",
+  "address": "台北市萬華區昆明街92之1號5樓",
+  "mrt": "西門",
+  "spot": "5樓",
+  "start": "2026-11-19",
+  "end": "2027-01-12",
+  "hours": "11:00–20:30（內用最後點餐 19:00）",
+  "rule": "book",
+  "price": "每人低消 350 元，另收 10% 服務費；主餐約 300–350 元",
+  "entry": "線上預約，每場 80 分鐘",
+  "hi": [
+   "有庶民拉麵、玫瑰塔等角色餐點",
+   "線上預約並達低消，隨機送制服小卡"
+  ],
+  "bonus": "周邊滿 1,299 元送雷射票",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/food/362524"
+   ],
+   [
+    "udn 旅遊",
+    "https://travel.udn.com/travel/story/7193/9893401"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "沒打開到店家官方公告，兩家媒體的日期和地址一致。捷運站是依地址判斷，來源沒寫。"
+ },
+ {
+  "name": "《新楓之谷》蕾媞 × 月讀女僕咖啡廳 主題店",
+  "word": "新楓之谷",
+  "type": "cafe",
+  "ip_name": "新楓之谷",
+  "ip_intro": "可愛 2D 畫風的線上角色扮演遊戲，蕾媞是新職業。",
+  "venue_name": "月讀女僕咖啡廳 台北西門店",
+  "venue_short": "月讀西門店",
+  "district": "萬華區",
+  "address": "台北市萬華區武昌街二段29號3樓",
+  "mrt": "西門",
+  "spot": "3樓",
+  "start": "2026-12-18",
+  "end": "2027-01-17",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "入場方式來源未寫，去之前先問店家",
+  "hi": [
+   "女僕全員扮成蕾媞",
+   "選指定套餐可和蕾媞女僕合拍拍立得"
+  ],
+  "bonus": "免費拿誓約卷軸；合照打卡再送馬卡龍",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=316667"
+   ],
+   [
+    "NOWnews",
+    "https://www.nownews.com/news/6900048"
+   ],
+   [
+    "愛食記（只查地址）",
+    "https://ifoodie.tw/restaurant/6006b1732261390cfdfdc7ab-%E6%9C%88%E8%AE%80%E5%A5%B3%E5%83%95%E5%92%96%E5%95%A1-%E5%8F%B0%E5%8C%97%E5%BA%97"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "地址來自愛食記，不是活動公告；營業時間、低消和訂位未確認。捷運站是依地址判斷，來源沒寫。"
+ },
+ {
+  "name": "《崩壞3rd》× 萌番 More Fun 休伯利安啟航主題餐廳",
+  "word": "崩壞3rd",
+  "type": "cafe",
+  "ip_name": "崩壞3rd",
+  "ip_intro": "由女武神對抗災難的動作手機遊戲。",
+  "venue_name": "SORA LINK（三創生活園區）",
+  "venue_short": "三創",
+  "district": "中正區",
+  "address": "台北市中正區市民大道三段2號8樓",
+  "mrt": "忠孝新生",
+  "spot": "8樓",
+  "start": "2026-10-23",
+  "end": "2026-12-27",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "平日訂位規則來源未寫",
+  "hi": [
+   "有六款角色主題餐點",
+   "點主餐送拍立得和插卡"
+  ],
+  "bonus": "單筆滿 800 元送角色透卡和虛寶卡",
+  "note": "12/27 就結束",
+  "closed": [],
+  "src": [
+   [
+    "萌朧動漫情報網",
+    "https://www.moelong.com/moelongnews/archives/68512"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "只打開一個媒體來源；營業時間、低消、訂位未確認。捷運站是依地址判斷，來源沒寫。"
+ },
+ {
+  "name": "《魂燃天乘》× 萌番 More Fun 主題餐廳",
+  "word": "魂燃天乘",
+  "type": "cafe",
+  "ip_name": "魂燃天乘",
+  "ip_intro": "台灣的動漫歌曲表演團體，這是他們第一次辦主題餐廳。",
+  "venue_name": "SORA LINK（三創生活園區）",
+  "venue_short": "三創",
+  "district": "中正區",
+  "address": "台北市中正區市民大道三段2號8樓",
+  "mrt": "忠孝新生",
+  "spot": "8樓",
+  "start": "2026-12-30",
+  "end": "2027-01-17",
+  "hours": "來源未寫",
+  "rule": "book",
+  "price": "特演場門票 1,500 元，另點 580 元套餐；一般場次價格未寫",
+  "entry": "要預約；特演場填表報名，每場限 50 人",
+  "hi": [
+   "點套餐送粉絲小卡和杯墊",
+   "特演場可看現場演出"
+  ],
+  "bonus": "滿 800 元送隨機寫真卡",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "Paradaily",
+    "https://news.para-daily.com/2026/12/23/taiwan-acg-festival-more-fun-collab/"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "只打開一個媒體來源。它是真人表演團體，不算典型動漫角色 IP，要不要收請再決定。捷運站是依地址判斷，來源沒寫。"
+ },
+ {
+  "name": "子午計畫「沉珀」主題咖啡 in KaMi cafe",
+  "word": "子午計畫",
+  "type": "cafe",
+  "ip_name": "子午計畫",
+  "ip_intro": "台灣的 VTuber 企劃，這次主角是莓ICHII、宓ISERI、璃MIRI。",
+  "venue_name": "KaMi cafe 台北店",
+  "venue_short": "KaMi cafe",
+  "district": "中正區",
+  "address": "台北市中正區許昌街42號4樓",
+  "mrt": "台北車站",
+  "spot": "4樓",
+  "start": "2026-12-10",
+  "end": "2027-01-03",
+  "hours": "來源未寫",
+  "rule": "book",
+  "price": "內用每人低消 180 元，不收服務費",
+  "entry": "內用線上預約；只買周邊可直接去",
+  "hi": [
+   "餐點達低消有來場禮",
+   "下半場是 12/23 到 1/3"
+  ],
+  "bonus": "",
+  "note": "高雄店同時舉辦，只能外帶",
+  "closed": [],
+  "src": [
+   [
+    "KaMi cafe 官方 Threads",
+    "https://www.threads.com/@kamicafetw"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": "營業時間未寫。捷運站是依地址判斷，來源沒寫。"
+ },
+ {
+  "name": "「回歸線 x 花開線」主題咖啡 in KaMi cafe",
+  "word": "回歸線花開線",
+  "type": "cafe",
+  "ip_name": "回歸線 x 花開線",
+  "ip_intro": "集合五部作品角色的聯名企劃，作品名稱來源未寫。",
+  "venue_name": "KaMi cafe 台北店",
+  "venue_short": "KaMi cafe",
+  "district": "中正區",
+  "address": "台北市中正區許昌街42號4樓",
+  "mrt": "台北車站",
+  "spot": "4樓",
+  "start": "2027-01-08",
+  "end": "2027-01-31",
+  "hours": "來源未寫",
+  "rule": "book",
+  "price": "每人低消 180 元（不含周邊），內用不收服務費",
+  "entry": "12/28 中午 12:00 開放台北店預約",
+  "hi": [
+   "一次集合五部作品",
+   "達餐點低消才能買周邊"
+  ],
+  "bonus": "",
+  "note": "上半場 1/8–1/19，下半場 1/20–1/31",
+  "closed": [],
+  "src": [
+   [
+    "KaMi cafe 官方 Threads",
+    "https://www.threads.com/@kamicafetw"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": "五部作品是哪些、營業時間都未確認，IP 介紹要再補。捷運站是依地址判斷，來源沒寫。"
+ },
+ {
+  "name": "《我喜歡上弟弟的前女友》× 草咖啡 主題特展",
+  "word": "弟弟前女友",
+  "type": "cafe",
+  "ip_name": "我喜歡上弟弟的前女友",
+  "ip_intro": "作者 KARAS押形的作品。",
+  "venue_name": "草咖啡 KUSA CAFE 西門店",
+  "venue_short": "草咖啡",
+  "district": "中正區",
+  "address": "台北市中正區博愛路52號1樓",
+  "mrt": "北門",
+  "spot": "1樓",
+  "start": "2026-12-19",
+  "end": "2027-01-11",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "入場方式來源未寫",
+  "hi": [
+   "咖啡廳裡的期間限定特展",
+   "官方預告有限定餐飲"
+  ],
+  "bonus": "",
+  "note": "簽書會 12/19、12/20 已結束",
+  "closed": [],
+  "src": [
+   [
+    "草咖啡官方 Threads",
+    "https://www.threads.com/@kusa.cafe"
+   ]
+  ],
+  "official": true,
+  "confidence": "medium",
+  "doubt": "餐飲內容、營業時間、是否低消未確認；店家貼文沒寫分店名。捷運站是依地址判斷，來源沒寫。"
+ },
+ {
+  "name": "NIJISANJI EN「Welcome home, boys!」快閃店",
+  "word": "彩虹社",
+  "type": "popup",
+  "ip_name": "彩虹社 NIJISANJI EN",
+  "ip_intro": "日本 VTuber 團體彩虹社的英語組，這次有七位成員。",
+  "venue_name": "松山文創園區",
+  "venue_short": "松菸",
+  "district": "信義區",
+  "address": "台北市信義區光復南路133號",
+  "mrt": "國父紀念館",
+  "spot": "藝異空間 S102（南向製菸工廠1樓）",
+  "start": "2027-01-01",
+  "end": "2027-01-10",
+  "hours": "平日 11:00–18:30；假日 10:00–19:00；1/1 為 12:00–19:00",
+  "rule": "free",
+  "price": "免費入場；小遊戲每次 180 元",
+  "entry": "免費，人多時可能發整理券",
+  "hi": [
+   "七位成員的全新居家造型",
+   "有拍照區和怪盜寶石小遊戲"
+  ],
+  "bonus": "每滿 1,100 元送鑰匙吊飾；滿 3,500 元送紙袋",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=316844"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "不是咖啡廳，查資料時順便找到，可能和其他組重複；沒打開主辦官方頁。"
+ },
+ {
+  "name": "2027「SigMa個展」",
+  "word": "SigMa",
+  "type": "exhibition",
+  "ip_name": "SigMa",
+  "ip_intro": "繪師 SigMa 的個人插畫展。",
+  "venue_name": "買動漫台北店",
+  "venue_short": "買動漫台北店",
+  "district": "中正區",
+  "address": "台北市中正區許昌街42號4樓",
+  "mrt": "台北車站",
+  "spot": "4樓",
+  "start": "2027-01-08",
+  "end": "2027-01-31",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "門票來源未寫",
+  "hi": [
+   "繪師個人展",
+   "消費滿額有贈品"
+  ],
+  "bonus": "滿 350 元送收藏卡；滿 1,800 元送壓克力鑰匙圈",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "萌朧動漫情報網",
+    "https://www.moelong.com/moelongnews/archives/73076"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "不是咖啡廳，是順便找到的繪師展；只有一個媒體來源，是否收門票未確認。捷運站是依地址判斷，來源沒寫。"
+ },
+ {
+  "name": "2027「sage・ジョー個展」",
+  "word": "sage・ジョー",
+  "type": "exhibition",
+  "ip_name": "sage・ジョー",
+  "ip_intro": "繪師 sage・ジョー的個人插畫展。",
+  "venue_name": "買動漫台北店",
+  "venue_short": "買動漫台北店",
+  "district": "中正區",
+  "address": "台北市中正區許昌街42號4樓",
+  "mrt": "台北車站",
+  "spot": "4樓",
+  "start": "2027-01-08",
+  "end": "2027-01-31",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "門票來源未寫",
+  "hi": [
+   "繪師個人展",
+   "消費滿額有贈品"
+  ],
+  "bonus": "滿 350 元送收藏卡；滿 1,500 元送光柵海報",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "萌朧動漫情報網",
+    "https://www.moelong.com/moelongnews/archives/73073"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "不是咖啡廳，是順便找到的繪師展；只有一個媒體來源，是否收門票未確認。捷運站是依地址判斷，來源沒寫。"
+ }
+]

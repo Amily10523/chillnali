@@ -1,0 +1,503 @@
+[
+ {
+  "name": "小王子：奇幻星旅",
+  "word": "小王子",
+  "type": "exhibition",
+  "ip_name": "小王子",
+  "ip_intro": "法國作家聖修伯里的經典童話，主角是住在 B612 星球的小王子",
+  "venue_name": "國立臺灣科學教育館",
+  "venue_short": "科教館",
+  "district": "士林區",
+  "address": "臺北市士林區士商路189號",
+  "mrt": "來源未寫",
+  "spot": "8樓東側展區",
+  "start": "2026-09-01",
+  "end": "2027-04-30",
+  "hours": "週二至五 09:00–17:00；週末 09:00–18:00（每小時一場）",
+  "rule": "ticket",
+  "price": "一般票 NT$800、親子同行套票 NT$640（依售票整理頁）",
+  "entry": "需購票，分場次體驗",
+  "hi": [
+   "戴 VR 頭盔走進小王子的星球",
+   "另有主題展區可以逛"
+  ],
+  "bonus": "憑票可領角色收藏卡",
+  "note": "每週一休館；身高需滿 120 公分",
+  "closed": [],
+  "src": [
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=310775"
+   ],
+   [
+    "TVBS",
+    "https://news.tvbs.com.tw/life/4015497"
+   ],
+   [
+    "自由時報",
+    "https://ec.ltn.com.tw/article/breakingnews/5558420"
+   ],
+   [
+    "KKday",
+    "https://www.kkday.com/zh-tw/product/770736"
+   ],
+   [
+    "揪好玩（票價）",
+    "https://jioujiou.tw/taipei-exhibition/"
+   ]
+  ],
+  "official": false,
+  "confidence": "high",
+  "doubt": "票價只有整理頁寫到；科教館官網上的展期頁沒找到，日期來自主辦方發布的新聞"
+ },
+ {
+  "name": "Mr.Donothing in 華山 1914",
+  "word": "什麼都不做",
+  "type": "popup",
+  "ip_name": "Mr.Donothing",
+  "ip_intro": "韓國插畫家 Heejae Cho 畫的角色，代表忙碌時什麼都不想做的心情",
+  "venue_name": "華山1914文化創意產業園區",
+  "venue_short": "華山",
+  "district": "中正區",
+  "address": "臺北市中正區八德路一段1號",
+  "mrt": "來源未寫",
+  "spot": "中3B館 1樓玻璃屋",
+  "start": "2026-10-30",
+  "end": "2027-01-05",
+  "hours": "11:00–21:00",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源沒寫入場方式",
+  "hi": [
+   "超過 200 款玩偶、公仔、文具和服飾",
+   "作者不定期週末簽名"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "華山1914官網",
+    "https://www.huashan1914.com/exhibition/MrDonothingin華山1914"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": "是否免費入場、簽名會時間；沒找到第二個媒體來源"
+ },
+ {
+  "name": "HOUSE CATS CLUB in Taiwan",
+  "word": "家貓俱樂部",
+  "type": "popup",
+  "ip_name": "HOUSE CATS CLUB",
+  "ip_intro": "東京選物品牌 Orneko 和插畫家 HONGAMA 合作的五隻家貓角色",
+  "venue_name": "華山1914文化創意產業園區",
+  "venue_short": "華山",
+  "district": "中正區",
+  "address": "臺北市中正區八德路一段1號",
+  "mrt": "來源未寫",
+  "spot": "中4B館 米酒作業場",
+  "start": "2026-12-11",
+  "end": "2027-01-03",
+  "hours": "12:00–21:00",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源沒寫入場方式",
+  "hi": [
+   "五隻個性不同的貓咪插畫",
+   "貓咪主題生活雜貨"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "華山1914官網",
+    "https://www.huashan1914.com/exhibition/小器生活華山店"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": "是否免費入場；沒找到第二個媒體來源"
+ },
+ {
+  "name": "NIJISANJI EN Welcome home, boys! POP UP STORE in 台北!",
+  "word": "彩虹社",
+  "type": "popup",
+  "ip_name": "彩虹社 NIJISANJI EN",
+  "ip_intro": "ANYCOLOR 旗下的 VTuber 團體，這次是七位英語圈成員",
+  "venue_name": "松山文創園區",
+  "venue_short": "松菸",
+  "district": "信義區",
+  "address": "臺北市信義區光復南路133號",
+  "mrt": "來源未寫",
+  "spot": "S102 藝異空間（南向製菸工廠1樓）",
+  "start": "2027-01-01",
+  "end": "2027-01-10",
+  "hours": "1/1 12:00–19:00；平日 11:00–18:30；假日 10:00–19:00",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；人多時可能發整理券",
+  "hi": [
+   "七位成員的居家造型周邊",
+   "撈寶石小遊戲，每次 NT$180"
+  ],
+  "bonus": "單筆每滿 NT$1,100 送隨機鑰匙吊飾；滿 NT$3,500 送限定紙袋",
+  "note": "贈品送完為止",
+  "closed": [],
+  "src": [
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=316844"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "松菸官網展演列表還沒看到這一檔"
+ },
+ {
+  "name": "神魔之塔 2027 慶典活動《14週年大冒險：勇闖以諾塔》",
+  "word": "神魔之塔",
+  "type": "convention",
+  "ip_name": "神魔之塔",
+  "ip_intro": "香港 Madhead 開發的轉珠手機遊戲",
+  "venue_name": "華視大樓",
+  "venue_short": "華視大樓",
+  "district": "大安區",
+  "address": "臺北市大安區光復南路116巷7號",
+  "mrt": "來源未寫",
+  "spot": "來源未寫",
+  "start": "2027-01-23",
+  "end": "2027-01-24",
+  "hours": "每日兩場 13:30–16:00、18:00–20:30",
+  "rule": "ticket",
+  "price": "NT$329",
+  "entry": "需購票；查詢時四場都顯示銷售截止",
+  "hi": [
+   "舞台表演、比賽和互動遊戲",
+   "搶先公開遊戲新消息"
+  ],
+  "bonus": "入場可得遊戲虛寶和實體福袋",
+  "note": "需滿 12 歲、遊戲等級 50 以上",
+  "closed": [],
+  "src": [
+   [
+    "遠大售票（主辦售票頁）",
+    "https://ticketplus.com.tw/activity/ec532c67ae4ef37caf7beff1c3bae8e3"
+   ],
+   [
+    "台灣展覽誌",
+    "https://twexhibition.com/events/4a2120615434dc493c6db194/"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": "之後會不會再釋票"
+ },
+ {
+  "name": "CWT-75 台灣同人誌販售會（台北場）",
+  "word": "CWT",
+  "type": "convention",
+  "ip_name": "CWT 台灣同人誌販售會",
+  "ip_intro": "台灣大型同人誌活動，可以買到各種動漫同人作品",
+  "venue_name": "國立臺灣大學綜合體育館",
+  "venue_short": "台大體育館",
+  "district": "大安區",
+  "address": "臺北市大安區羅斯福路四段1號",
+  "mrt": "來源未寫",
+  "spot": "1樓、3樓、4樓",
+  "start": "2027-02-13",
+  "end": "2027-02-14",
+  "hours": "尚未公布",
+  "rule": "unknown",
+  "price": "尚未公布",
+  "entry": "入場方式尚未公布",
+  "hi": [
+   "動漫同人誌和周邊攤位"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "CWT 官網",
+    "https://www.comicworld.com.tw/"
+   ],
+   [
+    "台灣同人誌中心",
+    "https://www.doujin.com.tw/events/info/2437"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": "時間和票價尚未公布"
+ },
+ {
+  "name": "2027 台北國際書展",
+  "word": "國際書展",
+  "type": "convention",
+  "ip_name": "動漫輕小說區（綜合）",
+  "ip_intro": "年度書展，設有動漫輕小說專區",
+  "venue_name": "台北世界貿易中心一館",
+  "venue_short": "世貿一館",
+  "district": "信義區",
+  "address": "臺北市信義區信義路五段5號",
+  "mrt": "來源未寫",
+  "spot": "一館",
+  "start": "2027-02-16",
+  "end": "2027-02-21",
+  "hours": "週二至四 10:00–18:00；週五、六 10:00–22:00；週日 10:00–20:00（依 Klook）",
+  "rule": "ticket",
+  "price": "預售票 NT$150（依售票整理頁）",
+  "entry": "需購票入場",
+  "hi": [
+   "有動漫輕小說展區",
+   "主題國是捷克"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "書展基金會官網",
+    "https://taipeibookfair.org/hot_news_posts/5433/"
+   ],
+   [
+    "Klook",
+    "https://www.klook.com/en-US/activity/102915-taipei-international-book-exhibition/"
+   ],
+   [
+    "揪好玩（票價）",
+    "https://jioujiou.tw/taipei-exhibition/"
+   ]
+  ],
+  "official": true,
+  "confidence": "medium",
+  "doubt": "日期地點確定；角色展區和現場票價尚未查到，是否算 IP 活動請人工決定"
+ },
+ {
+  "name": "2027 台北國際玩具設計展（與設計玩創意文具展同場）",
+  "word": "玩具設計展",
+  "type": "convention",
+  "ip_name": "玩具設計（綜合）",
+  "ip_intro": "玩具和文具的展售活動，來源沒列出參展角色",
+  "venue_name": "台北世界貿易中心一館",
+  "venue_short": "世貿一館",
+  "district": "信義區",
+  "address": "臺北市信義區信義路五段5號",
+  "mrt": "來源未寫",
+  "spot": "一館",
+  "start": "2027-01-22",
+  "end": "2027-01-25",
+  "hours": "10:00–18:00",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "入場方式請洽主辦單位",
+  "hi": [
+   "玩具和創意文具同場展出"
+  ],
+  "bonus": "",
+  "note": "",
+  "closed": [],
+  "src": [
+   [
+    "台北世貿官網",
+    "https://www.twtc.com.tw/exhibition_more.aspx?p=home&id=32831"
+   ],
+   [
+    "weekendstroll",
+    "https://weekendstroll.com/events/twtc-32831"
+   ]
+  ],
+  "official": true,
+  "confidence": "low",
+  "doubt": "沒查到有哪些角色或 IP；票價未知，建議確認後再上架"
+ },
+ {
+  "name": "蔚藍檔案 Only7",
+  "word": "蔚藍檔案",
+  "type": "convention",
+  "ip_name": "蔚藍檔案",
+  "ip_intro": "以學園都市為舞台的手機遊戲",
+  "venue_name": "台北市客家文化中心",
+  "venue_short": "客家文化中心",
+  "district": "中正區",
+  "address": "臺北市中正區汀州路三段2號",
+  "mrt": "來源未寫",
+  "spot": "5樓",
+  "start": "2027-01-09",
+  "end": "2027-01-09",
+  "hours": "10:30–16:00",
+  "rule": "ticket",
+  "price": "NT$250",
+  "entry": "需購票入場；Cosplay 要先登記",
+  "hi": [
+   "只賣《蔚藍檔案》主題的同人作品"
+  ],
+  "bonus": "",
+  "note": "粉絲自辦活動，非遊戲官方主辦",
+  "closed": [],
+  "src": [
+   [
+    "活動官網",
+    "https://sites.google.com/view/bluearchiveonly7intaiwa"
+   ],
+   [
+    "台灣同人誌中心",
+    "https://www.doujin.com.tw/events/info/2525"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": ""
+ },
+ {
+  "name": "もう一度、完全燃焼 第二回 TAIWAN CUP《賽馬娘 Pretty Derby》與競馬 Only",
+  "word": "賽馬娘",
+  "type": "convention",
+  "ip_name": "賽馬娘 Pretty Derby",
+  "ip_intro": "把賽馬化為少女角色的日本遊戲和動畫",
+  "venue_name": "台北市客家文化中心",
+  "venue_short": "客家文化中心",
+  "district": "中正區",
+  "address": "臺北市中正區汀州路三段2號",
+  "mrt": "來源未寫",
+  "spot": "來源未寫",
+  "start": "2027-01-30",
+  "end": "2027-01-30",
+  "hours": "10:30–16:30",
+  "rule": "ticket",
+  "price": "NT$250",
+  "entry": "需購票入場",
+  "hi": [
+   "賽馬娘和賽馬主題的同人作品"
+  ],
+  "bonus": "",
+  "note": "粉絲自辦活動，非遊戲官方主辦",
+  "closed": [],
+  "src": [
+   [
+    "台灣同人誌中心",
+    "https://www.doujin.com.tw/events/info/2581"
+   ]
+  ],
+  "official": false,
+  "confidence": "medium",
+  "doubt": "只查到同人活動登錄頁，主辦的臉書頁沒有打開確認"
+ },
+ {
+  "name": "忍者旅行100%（落第忍者亂太郎主題同人誌展售會）",
+  "word": "忍者亂太郎",
+  "type": "convention",
+  "ip_name": "忍者亂太郎",
+  "ip_intro": "描寫忍術學園學生日常的日本長壽動畫",
+  "venue_name": "台北市客家文化中心",
+  "venue_short": "客家文化中心",
+  "district": "中正區",
+  "address": "臺北市中正區汀州路三段2號",
+  "mrt": "來源未寫",
+  "spot": "5樓",
+  "start": "2027-03-06",
+  "end": "2027-03-06",
+  "hours": "10:30–16:00",
+  "rule": "unknown",
+  "price": "尚未公布",
+  "entry": "票務尚未公布",
+  "hi": [
+   "忍者亂太郎主題的同人作品"
+  ],
+  "bonus": "",
+  "note": "粉絲自辦活動，非動畫官方主辦",
+  "closed": [],
+  "src": [
+   [
+    "活動官網",
+    "https://gj-events.gjs.tw/rakuran/"
+   ],
+   [
+    "台灣同人誌中心",
+    "https://www.doujin.com.tw/events/info/2497"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": "票價未定；登錄頁寫 15:30 結束，官網寫 16:00"
+ },
+ {
+  "name": "日本 VOCALOID 創作者連結 V²PN Ver. 2027",
+  "word": "VOCALOID",
+  "type": "convention",
+  "ip_name": "VOCALOID",
+  "ip_intro": "用歌聲合成軟體創作音樂的文化，代表角色是初音未來",
+  "venue_name": "台北市客家文化中心",
+  "venue_short": "客家文化中心",
+  "district": "中正區",
+  "address": "臺北市中正區汀州路三段2號",
+  "mrt": "來源未寫",
+  "spot": "5樓",
+  "start": "2027-03-20",
+  "end": "2027-03-21",
+  "hours": "10:30–16:30（18:00 結束）",
+  "rule": "unknown",
+  "price": "一般票尚未公布",
+  "entry": "票務尚未公布",
+  "hi": [
+   "日本 VOCALOID 創作者交流",
+   "主題同人作品"
+  ],
+  "bonus": "",
+  "note": "民間團體主辦的創作交流活動",
+  "closed": [],
+  "src": [
+   [
+    "活動官網",
+    "https://v2pn.futureimages.tw/2027/"
+   ],
+   [
+    "台灣同人誌中心",
+    "https://www.doujin.com.tw/events/info/2533"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": "一般票價未定"
+ },
+ {
+  "name": "Re:從零開始的異世界生活 北部 ONLY《RE: Only》",
+  "word": "Re:Zero",
+  "type": "convention",
+  "ip_name": "Re:從零開始的異世界生活",
+  "ip_intro": "主角死後會回到過去的日本輕小說和動畫",
+  "venue_name": "郵政博物館",
+  "venue_short": "郵政博物館",
+  "district": "中正區",
+  "address": "臺北市中正區重慶南路二段45號",
+  "mrt": "來源未寫",
+  "spot": "10樓大禮堂",
+  "start": "2027-03-27",
+  "end": "2027-03-27",
+  "hours": "一般入場 10:30–15:30（16:00 結束）",
+  "rule": "ticket",
+  "price": "NT$220",
+  "entry": "需購票入場；報名方式見官網",
+  "hi": [
+   "《Re:Zero》主題的同人作品"
+  ],
+  "bonus": "",
+  "note": "粉絲自辦活動，非動畫官方主辦",
+  "closed": [],
+  "src": [
+   [
+    "活動官網",
+    "https://reonlytw2027.wixsite.com/re0nlytw2027"
+   ],
+   [
+    "台灣同人誌中心",
+    "https://www.doujin.com.tw/events/info/2565"
+   ]
+  ],
+  "official": true,
+  "confidence": "high",
+  "doubt": "票價只有登錄頁寫到"
+ }
+]

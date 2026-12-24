@@ -1,0 +1,624 @@
+[
+ {
+  "slug": "chiikawa-clinic-huashan-2026",
+  "name": "Chiikawa Clinic 吉伊卡哇診所快閃店",
+  "venue": "huashan",
+  "spot": "中2館",
+  "start": "2026-12-18",
+  "end": "2027-01-10",
+  "hours": "11:00–21:00",
+  "rule": "free",
+  "price": "免費",
+  "entry": "12/21 起自由入場；人多時可能改發當日整理券或提前停止排隊",
+  "src": [
+   [
+    "窩客島",
+    "https://www.walkerland.com.tw/subject/view/426032"
+   ],
+   [
+    "聯合報旅遊",
+    "https://travel.udn.com/travel/story/7205/9949911"
+   ]
+  ]
+ },
+ {
+  "slug": "brunch-brother-cafe-huashan-2026",
+  "name": "早午餐兄弟 BRUNCH CAFÉ 放空所",
+  "venue": "huashan",
+  "spot": "中7A館",
+  "start": "2026-12-17",
+  "end": "2027-01-31",
+  "hours": "11:00–19:00",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；來源沒有提到需要預約",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "jimmy-head-to-head-huashan-2026",
+  "name": "《與幾米頭碰頭》全境式沉浸互動展",
+  "venue": "huashan",
+  "spot": "東3A館 Magic Box 數位故事館",
+  "start": "2026-12-24",
+  "end": "2027-02-14",
+  "hours": "10:00–18:00（17:00 最後入場）",
+  "rule": "ticket",
+  "price": "展期單人票 NT$450",
+  "entry": "需購票入場",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ],
+   [
+    "FUNIT",
+    "https://gofunit.com/%E5%8F%B0%E5%8C%97%E5%B1%95%E8%A6%BD%E7%89%B9%E5%B1%95%E6%94%BB%E7%95%A5/"
+   ]
+  ]
+ },
+ {
+  "slug": "sanrio-besties-popup-huashan-2026",
+  "name": "三麗鷗閨蜜好時光快閃店",
+  "venue": "huashan",
+  "spot": "西4館",
+  "start": "2026-12-17",
+  "end": "2027-03-01",
+  "hours": "11:00–20:00（19:50 最後入場）",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；來源沒有提到需要預約",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "snoopy-british-time-huashan-2026",
+  "name": "史努比的英倫漫時光快閃店",
+  "venue": "huashan",
+  "spot": "中4A館 1樓",
+  "start": "2026-12-18",
+  "end": "2027-04-06",
+  "hours": "10:30–19:00",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；來源沒有提到需要預約",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "apothecary-diaries-immersive-huashan-2026",
+  "name": "藥師少女的獨語【宮廷的試煉】沉浸體驗展",
+  "venue": "huashan",
+  "spot": "中4B館",
+  "start": "2026-12-19",
+  "end": "2027-04-06",
+  "hours": "11:00–19:00（展區 18:00 停止入場）",
+  "rule": "ticket",
+  "price": "展期單次票 NT$650、雙次票 NT$1,190",
+  "entry": "需購票入場",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "mermaid-melody-popup-huashan-2026",
+  "name": "真珠美人魚 POP-UP SHOP",
+  "venue": "huashan",
+  "spot": "中5B館 鍋爐室",
+  "start": "2026-12-18",
+  "end": "2027-04-06",
+  "hours": "11:00–19:00（18:45 商店最後入場）",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；來源沒有提到需要預約",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "death-note-immersive-huashan-2026",
+  "name": "死亡筆記本【正義的對決】沉浸體驗展",
+  "venue": "huashan",
+  "spot": "西1館",
+  "start": "2026-12-19",
+  "end": "2027-04-06",
+  "hours": "11:00–19:00（展區 18:00 停止入場）",
+  "rule": "ticket",
+  "price": "單線票 NT$550、雙線票 NT$1,050",
+  "entry": "展區需購票；展覽商店免費入場",
+  "src": [
+   [
+    "展覽官網",
+    "https://deathnote.tropicse.com/"
+   ],
+   [
+    "華山1914官網",
+    "https://www.huashan1914.com/exhibition/%E6%AD%BB%E4%BA%A1%E7%AD%86%E8%A8%98%E6%9C%AC%E3%80%90%E6%AD%A3%E7%BE%A9%E7%9A%84%E5%B0%8D%E6%B1%BA%E3%80%91%E6%B2%89%E6%B5%B8%E9%AB%94%E9%A9%97%E5%B1%95"
+   ]
+  ]
+ },
+ {
+  "slug": "san-x-universe-huashan-2026",
+  "name": "San-X Universe Happiness to You",
+  "venue": "huashan",
+  "spot": "中7B館",
+  "start": "2026-12-18",
+  "end": "2027-04-06",
+  "hours": "11:00–18:00（17:30 最後入場）",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；來源沒有提到需要預約",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "dandadan-animation-works-huashan-2026",
+  "name": "膽大黨 Animation Works 展",
+  "venue": "huashan",
+  "spot": "東2A、2B館",
+  "start": "2026-12-25",
+  "end": "2027-04-06",
+  "hours": "10:00–18:00（17:30 停止售票及入場）",
+  "rule": "ticket",
+  "price": "展期單人票 NT$450",
+  "entry": "需購票入場",
+  "src": [
+   [
+    "Taiwan News",
+    "https://www.taiwannews.com.tw/zh/news/6464059"
+   ],
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "taku-ichiban-anime-popup-huashan-2026",
+  "name": "宅一番《動漫主場》快閃店",
+  "venue": "huashan",
+  "spot": "西2館",
+  "start": "2026-12-18",
+  "end": "2027-04-06",
+  "hours": "11:00–19:00（18:45 最後入場）",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；來源沒有提到需要預約",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "snoopy-pickleball-songshan-2026",
+  "name": "SNOOPY PICKLEBALL TOUR 台北松菸站",
+  "venue": "songyan",
+  "spot": "1號倉庫",
+  "start": "2026-12-25",
+  "end": "2026-12-27",
+  "hours": "快閃店 08:00–22:00",
+  "rule": "free",
+  "price": "快閃店免費；匹克球體驗 NT$1,990 起",
+  "entry": "快閃店免費逛；打匹克球要先預約梯次",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ],
+   [
+    "松山文創園區官網",
+    "https://www.songshanculturalpark.org/exhibition/activity/38f89fa9-6d40-450c-b3c9-c967a5c8da90"
+   ]
+  ]
+ },
+ {
+  "slug": "attack-on-titan-popup-songshan-2026",
+  "name": "《進擊的巨人 The Final Season》快閃店",
+  "venue": "songyan",
+  "spot": "南向製菸工廠東側",
+  "start": "2026-12-30",
+  "end": "2027-03-01",
+  "hours": "11:00–19:00（依報導，官網未列）",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；來源沒有提到需要預約",
+  "src": [
+   [
+    "松山文創園區官網",
+    "https://www.songshanculturalpark.org/exhibition/activity/38f89fa9-6d40-450c-b3c9-c967a5c8da90"
+   ],
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "haikyu-10th-exhibition-songshan-2026",
+  "name": "排球少年!! 動畫 10 週年紀念展",
+  "venue": "songyan",
+  "spot": "2樓多功能展演廳",
+  "start": "2026-12-25",
+  "end": "2027-03-28",
+  "hours": "10:00–18:00（17:30 停止售票及入場）",
+  "rule": "ticket",
+  "price": "展期單人票 NT$450、雙人票 NT$830",
+  "entry": "需購票入場",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ],
+   [
+    "立報傳媒",
+    "https://www.limedia.tw/fea/75207/"
+   ],
+   [
+    "松山文創園區官網",
+    "https://www.songshanculturalpark.org/exhibition/activity/38f89fa9-6d40-450c-b3c9-c967a5c8da90"
+   ]
+  ]
+ },
+ {
+  "slug": "idolmaster-popup-songshan-2027",
+  "name": "偶像大師系列快閃店 2027「寶島紀行」",
+  "venue": "songyan",
+  "spot": "3號倉庫",
+  "start": "2027-01-20",
+  "end": "2027-01-26",
+  "hours": "尚未公布",
+  "rule": "unknown",
+  "price": "尚未公布",
+  "entry": "入場方式官方尚未公布",
+  "src": [
+   [
+    "偶像大師官網",
+    "https://idolmaster-official.jp/news/01_20408"
+   ],
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=315569"
+   ]
+  ]
+ },
+ {
+  "slug": "pikmin-bloom-journey-taipei-2027",
+  "name": "Pikmin Bloom Journey 2027 in 臺北",
+  "venue": "songyan",
+  "spot": "文化廣場（贈品領取處）",
+  "start": "2027-01-30",
+  "end": "2027-01-31",
+  "hours": "09:00–18:00",
+  "rule": "ticket",
+  "price": "NT$590",
+  "entry": "要先在 App 內購票，兩天擇一參加；每日票數有限",
+  "src": [
+   [
+    "4Gamers",
+    "https://www.4gamers.com.tw/news/detail/83862/pikmin-bloom-journey-2027"
+   ],
+   [
+    "松山文創園區官網",
+    "https://www.songshanculturalpark.org/exhibition/activity/38f89fa9-6d40-450c-b3c9-c967a5c8da90"
+   ]
+  ]
+ },
+ {
+  "slug": "pokemon-craft-exhibition-songshan-2027",
+  "name": "寶可夢 × 工藝展：美與匠心的綺趣相遇",
+  "venue": "songyan",
+  "spot": "5號倉庫",
+  "start": "2027-02-08",
+  "end": "2027-05-02",
+  "hours": "10:00–18:00（17:00 停止售票及入場）",
+  "rule": "ticket",
+  "price": "預售 NT$350（到 2/7）、展期 NT$450",
+  "entry": "購票時要選參觀日期，不用另外預約時段",
+  "src": [
+   [
+    "CTWANT",
+    "https://www.ctwant.com/article/502521/"
+   ],
+   [
+    "NOWnews",
+    "https://www.nownews.com/news/6882987"
+   ]
+  ]
+ },
+ {
+  "slug": "tomica-plarail-cks-2026",
+  "name": "TOMICA & PLARAIL 交通慶典",
+  "venue": "cks",
+  "spot": "1展廳",
+  "start": "2026-12-17",
+  "end": "2027-03-01",
+  "hours": "10:00–18:00",
+  "rule": "ticket",
+  "price": "展期單人票 NT$300",
+  "entry": "需購票入場",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "death-note-popup-ximen-2026",
+  "name": "《DEATH NOTE 死亡筆記本》快閃店",
+  "venue": "ximen",
+  "spot": "西門地下市第三廣場",
+  "start": "2026-12-17",
+  "end": "2027-01-24",
+  "hours": "11:00–21:00",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；來源沒有提到需要預約",
+  "src": [
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=316979"
+   ],
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "chainsaw-man-reze-popup-ximen-2026",
+  "name": "劇場版《鏈鋸人 蕾潔篇》PLAZA 快閃店",
+  "venue": "ximen",
+  "spot": "地下街6號店鋪",
+  "start": "2026-12-25",
+  "end": "2027-01-08",
+  "hours": "尚未查到",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；來源沒有提到需要預約",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "ufotable-popup-a11-2026",
+  "name": "ufotable WEBSHOP POP-UP 展 2026",
+  "venue": "shinkong",
+  "spot": "A11 6樓信義劇場",
+  "start": "2026-12-11",
+  "end": "2027-01-24",
+  "hours": "11:00–21:00（依百貨調整）",
+  "rule": "book",
+  "price": "依消費條件入場",
+  "entry": "商售區要用漫遊社官方 LINE 預約；展覽區憑購物特典入場",
+  "src": [
+   [
+    "AniHK",
+    "https://anihk.com/news/ufotable-25th-taipei-webshop-pop-up-december"
+   ]
+  ]
+ },
+ {
+  "slug": "sega-popup-a11-2026",
+  "name": "SEGA POP-UP SHOP at 台灣新光三越",
+  "venue": "shinkong",
+  "spot": "A11 1樓",
+  "start": "2026-12-14",
+  "end": "2027-01-04",
+  "hours": "依百貨營業時間",
+  "rule": "unknown",
+  "price": "來源未寫",
+  "entry": "來源沒寫入場方式",
+  "src": [
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=316754"
+   ]
+  ]
+ },
+ {
+  "slug": "zhenhuan-popup-a8-2026",
+  "name": "《甄嬛傳》快閃店「熹妃回宮」",
+  "venue": "shinkong",
+  "spot": "A8 3樓",
+  "start": "2026-12-15",
+  "end": "2027-01-10",
+  "hours": "週一至四 11:00–21:30；週五、六 11:00–22:00",
+  "rule": "free",
+  "price": "免費",
+  "entry": "免費入場；來源沒有提到需要預約",
+  "src": [
+   [
+    "食尚玩家",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ]
+ },
+ {
+  "slug": "kamen-rider-kuuga-25th-syntrend-2027",
+  "name": "假面騎士空我 25 週年紀念：超 Kuuga 展",
+  "venue": "syntrend",
+  "spot": "6樓 INCUBASE Arena",
+  "start": "2027-01-12",
+  "end": "2027-04-11",
+  "hours": "週日至四 11:00–21:30；週五、六 11:00–22:00（閉館前 30 分鐘停止入場）",
+  "rule": "ticket",
+  "price": "早鳥 NT$280（到 1/11）、全票 NT$380",
+  "entry": "需購票入場",
+  "src": [
+   [
+    "Klook 購票頁",
+    "https://www.klook.com/zh-TW/activity/251750-kamen-rider-kuuga-25th-anniversary-super-kuuga-exhibition/"
+   ],
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=315800"
+   ]
+  ]
+ },
+ {
+  "slug": "detective-conan-myanime-cafe-2026",
+  "name": "名偵探柯南 × MyAnime Café 台北店",
+  "venue": "syntrend",
+  "spot": "7樓 MyAnime Café",
+  "start": "2026-12-24",
+  "end": "",
+  "hours": "依百貨營業時間",
+  "rule": "book",
+  "price": "低消來源未寫",
+  "entry": "用餐前要先上網訂位",
+  "src": [
+   [
+    "NEWS586",
+    "https://news.586.com.tw/2026/12/665841/"
+   ],
+   [
+    "民生電子報",
+    "https://lifenews.com.tw/636642"
+   ]
+  ]
+ },
+ {
+  "slug": "zenless-zone-zero-gratte-ximen-2026",
+  "name": "《絕區零》× animate Gratte",
+  "venue": "ximen",
+  "spot": "animate Gratte 西門站",
+  "start": "2026-12-09",
+  "end": "2027-01-03",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "依品項計價",
+  "entry": "來源沒寫是否要排隊或抽號碼牌",
+  "src": [
+   [
+    "巴哈姆特 GNN",
+    "https://gnn.gamer.com.tw/detail.php?sn=316334"
+   ]
+  ]
+ },
+ {
+  "slug": "nu-carnival-cafe-ouen-2026",
+  "name": "新世界狂歡聯名咖啡廳",
+  "venue": "ouen",
+  "spot": "1樓",
+  "start": "2026-12-18",
+  "end": "2027-01-31",
+  "hours": "平日梯次 11:00／12:30／14:30／16:00／18:00",
+  "rule": "book",
+  "price": "依梯次與餐點，見購票頁",
+  "entry": "分梯次入場，先到 KKTIX 查看場次",
+  "src": [
+   [
+    "KKTIX 活動頁",
+    "https://capsuleleu.kktix.cc/events/nucarnival2026"
+   ]
+  ]
+ },
+ {
+  "slug": "duck-c4-cafe-shilin-2026",
+  "name": "Duck-C4 café「鴨梨子的午茶派對」",
+  "venue": "leible",
+  "spot": "店內",
+  "start": "2026-12-19",
+  "end": "2026-12-27",
+  "hours": "來源未寫",
+  "rule": "unknown",
+  "price": "依餐點",
+  "entry": "開幕日有預約入場，其他日期請先問店家",
+  "src": [
+   [
+    "報新聞",
+    "https://news.pchome.com.tw/living/meganews/20261221/index-79784786429918335009.html"
+   ]
+  ]
+ },
+ {
+  "slug": "taipei-anime-festival-2027",
+  "name": "2027 第 15 屆台北國際動漫節",
+  "venue": "twtc",
+  "spot": "一樓展場",
+  "start": "2027-01-28",
+  "end": "2027-02-01",
+  "hours": "10:00–18:00",
+  "rule": "ticket",
+  "price": "預售 NT$120（到 1/27）、展期 NT$180",
+  "entry": "需購票入場",
+  "src": [
+   [
+    "動漫節官網",
+    "https://www.ccpa.org.tw/tica/data.php?id=429762&tpl=11"
+   ],
+   [
+    "威傳媒",
+    "https://news.pchome.com.tw/society/winnews/20261222/index-79794647491935346002.html"
+   ]
+  ]
+ },
+ {
+  "slug": "taipei-game-show-2027",
+  "name": "2027 台北國際電玩展",
+  "venue": "nangang",
+  "spot": "1樓與4樓",
+  "start": "2027-01-21",
+  "end": "2027-01-24",
+  "hours": "請見官方公告",
+  "rule": "ticket",
+  "price": "票價請見官方公告",
+  "entry": "需購票入場",
+  "src": [
+   [
+    "XFastest",
+    "https://news.xfastest.com/172423/2027%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E9%9B%BB%E7%8E%A9%E5%B1%95%E6%96%B0%E4%BD%9C%E3%80%81%E7%86%B1%E9%96%80%E9%81%8A%E6%88%B2%E9%BD%8A%E8%81%9A%E3%80%81%E5%A4%9A%E7%A8%AE%E5%91%A8%E9%82%8A/"
+   ],
+   [
+    "逛展吧",
+    "https://goevent.tw/guides/anime-game-comic-expo-guide-2027"
+   ]
+  ]
+ },
+ {
+  "slug": "fancy-frontier-48-2027",
+  "name": "Fancy Frontier 開拓動漫祭 48",
+  "venue": "expo",
+  "spot": "爭艷館",
+  "start": "2027-02-19",
+  "end": "2027-02-21",
+  "hours": "10:30–17:00（2/21 到 16:30）",
+  "rule": "ticket",
+  "price": "單日票 NT$200",
+  "entry": "需購票入場",
+  "src": [
+   [
+    "開拓動漫官網",
+    "https://www.f-2.com.tw/"
+   ]
+  ]
+ }
+]

@@ -59,6 +59,7 @@ EVENTS = [
         "hi": ["角色限定餐飲", "1/7 起推出第二波周邊"],
         "src": [("KKTIX 活動頁", "https://capsuleleu.kktix.cc/events/nucarnival2026")],
         "official": True,
+        "hold": "原作有限制級版本",
     },
     {
         "slug": "duck-c4-cafe-shilin-2026",
@@ -142,5 +143,6 @@ EVENTS = [
         "hi": ["同人誌即售會", "角色扮演活動"],
         "src": [("開拓動漫官網", "https://www.f-2.com.tw/")],
         "official": True,
+        "hold": "同人作品由粉絲自製，可能有成人刊物；主辦規定還沒確認",
     },
 ]

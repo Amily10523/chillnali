@@ -82,6 +82,7 @@ EVENTS = [
         ],
         "official": True,
         "note": "同人創作活動，由 CWT 主辦，非動漫官方活動",
+        "hold": "同人作品由粉絲自製，可能有成人刊物；主辦規定還沒確認",
     },
     {
         "slug": "blue-archive-only-7-2027",
@@ -104,6 +105,7 @@ EVENTS = [
         ],
         "official": True,
         "note": "粉絲自辦活動，非遊戲官方主辦",
+        "hold": "主辦有「十八禁刊物販售規則」，現場可能有成人刊物",
     },
     {
         "slug": "nintama-only-2027",
@@ -126,6 +128,7 @@ EVENTS = [
         ],
         "official": True,
         "note": "粉絲自辦活動，非動畫官方主辦",
+        "hold": "同人作品由粉絲自製，可能有成人刊物；主辦規定還沒確認",
     },
     {
         "slug": "v2pn-vocaloid-2027",
@@ -148,6 +151,7 @@ EVENTS = [
         ],
         "official": True,
         "note": "民間團體主辦的創作交流活動",
+        "hold": "同人作品由粉絲自製，可能有成人刊物；主辦規定還沒確認",
     },
     {
         "slug": "re-zero-only-2027",
@@ -170,5 +174,6 @@ EVENTS = [
         ],
         "official": True,
         "note": "粉絲自辦活動，非動畫官方主辦",
+        "hold": "同人作品由粉絲自製，可能有成人刊物；主辦規定還沒確認",
     },
 ]

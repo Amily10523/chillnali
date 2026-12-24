@@ -12,13 +12,14 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.worksheet.datavalidation import DataValidation
 
 from builder.facts import RULE, venue
-from data import EVENTS, TYPES
+from data import EVENTS, HOLD, TYPES
+from data.categories import VENUES as ALL_VENUES
 
 R = Path(sys.argv[1])
 INK, ASK = "1F4DB8", "FF9A5C"
 day = dt.date.fromisoformat
 read = lambda n: json.loads((R / n).read_text(encoding="utf-8")) if (R / n).exists() else []
-audit = {a["slug"]: a for n in ("audit.json", "audit_new.json") for a in read(n)}
+audit = {a["slug"]: a for n in ("audit.json", "audit_new.json", "audit_ximen.json") for a in read(n)}
 fill = lambda c: PatternFill("solid", fgColor=c)
 font = lambda **k: Font(name="Noto Sans TC", size=k.pop("size", 11), **k)
 wb = Workbook()
@@ -116,6 +117,11 @@ names = {e["name"][:6] for e in EVENTS}
 hold = [
     [h["name"], h["reason"], h["start"], h["end"] or "未公布", h["venue"], h["url"], None] for h in read("hold.json")
 ]
+hold = [
+    [e["name"], e["hold"], day(e["start"]), day(e["end"]) if e["end"] else "未公布"]
+    + [f"{ALL_VENUES[e['venue']][0]} {e['spot']}", e["src"][0][1], None]
+    for e in HOLD
+] + hold
 table(
     "先不上架",
     ["活動", "為什麼先不放", "開始日", "結束日", "地點", "來源", "你的決定"],

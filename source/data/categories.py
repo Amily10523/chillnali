@@ -170,6 +170,15 @@ VENUES = {
         "hakka-cultural-center",
     ),
     "postal": ("郵政博物館", "郵政博物館", "中正區", "台北市中正區重慶南路二段45號", "", "postal-museum"),
+    "ximending": (
+        "西門町商圈",
+        "西門町",
+        "萬華區",
+        "台北市萬華區捷運西門站 6 號出口一帶",
+        "西門站",
+        "ximending",
+    ),
+    "abase": ("A-BASE", "A-BASE", "萬華區", "台北市萬華區成都路29號", "西門站", "a-base"),
 }
 TYPES = {
     "exhibition": ("展覽", "台北角色展覽"),
@@ -226,6 +235,10 @@ IPS = {
     "bluearchive": "蔚藍檔案",
     "nintama": "忍者亂太郎",
     "rezero": "Re:Zero",
+    "silverpalace": "白銀之城",
+    "genshin": "原神",
+    "machicat": "麻吉貓、星期一的布魯斯",
+    "azurlane": "碧藍航線",
 }
 IP_SLUG = {
     "chiikawa": "chiikawa",
@@ -276,4 +289,8 @@ IP_SLUG = {
     "bluearchive": "blue-archive",
     "nintama": "nintama-rantaro",
     "rezero": "re-zero",
+    "silverpalace": "silver-palace",
+    "genshin": "genshin-impact",
+    "machicat": "machi-cat",
+    "azurlane": "azur-lane",
 }
