@@ -23,7 +23,7 @@
 | --- | --- |
 | `slug` | 網址，上線後不要改 |
 | `word` | 票券上的大字 |
-| `type` | `exhibition` 展覽、`popup` 快閃店、`cafe` 聯名咖啡廳、`convention` 大型展會 |
+| `type` | `exhibition` 展覽、`popup` 快閃店、`cafe` 聯名咖啡廳、`convention` 動漫展會 |
 | `start`、`end` | `2026-12-25` 這種格式；結束日還沒公布就留空 |
 | `rule` | `free` 免費、`ticket` 要買票、`book` 要預約、`unknown` 還沒確認 |
 | `src` | 來源，至少一個。來源沒寫的就寫「來源未寫」，不要猜 |

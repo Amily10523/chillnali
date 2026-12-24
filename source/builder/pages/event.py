@@ -3,7 +3,7 @@
 import re
 from html import escape as h
 
-from data import CHECKED, EVENTS, IP_SLUG, IPS, TYPES
+from data import EVENTS, IP_SLUG, IPS, TYPES
 
 from .. import link as links
 from .. import schema
@@ -96,7 +96,9 @@ def _sources(e):
     """來源分三種：官方排最前面，再來購票、報導"""
 
     def role(name):
-        return 1 if "購票" in name or "KKTIX" in name else 0 if "官網" in name else 2
+        if any(x in name for x in ("購票", "KKTIX", "KKday", "Klook", "訂位")):
+            return 1
+        return 0 if any(x in name for x in ("官網", "官方", "粉專")) else 2
 
     out = ""
     for i, (name, url) in enumerate(sorted(e["src"], key=lambda x: role(x[0]))):
@@ -139,7 +141,7 @@ def event(e):
             f'{crumb(path)}<section class="hero"><div class="row">{tags(e)}</div>{_title(e)}</section>\n'
             f'<div class="two evt">{_sources(e)}\n'
             f'<article class="stack"><p class="answer">{_ticket(e)}</p>{_table(e)}\n{_qa(e, questions)}\n'
-            f'<p class="src">最後整理：<time datetime="{CHECKED}">{CHECKED.replace("-", "/")}</time>{media}</p></article>\n'
+            f'<p class="src">最後整理：<time datetime="{e["checked"]}">{e["checked"].replace("-", "/")}</time>{media}</p></article>\n'
             f"{_aside(e)}</div>"
         )
         ld = [schema.event(e, summary), schema.breadcrumb(path), schema.faq(questions)]

@@ -1,0 +1,520 @@
+[
+ {
+  "slug": "chiikawa-9090-lalaport-2027",
+  "verdict": "fix",
+  "changes": {
+   "price": "入場費來源未寫；商品 NT$140–4,270",
+   "note": "第一階段抽籤 12/16 已公布；12/17 起有空位才開放登記，先到先得。入場要帶登記時的證件正本"
+  },
+  "evidence": [
+   [
+    "日期、6樓、時間、抽籤規則、商品價格",
+    "https://news.tvbs.com.tw/life/4062914"
+   ]
+  ],
+  "left_for_human": "",
+  "note": ""
+ },
+ {
+  "slug": "nijisanji-en-popup-songshan-2027",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [],
+  "left_for_human": "只有巴哈一個來源，這次打不開。請核對日期 1/1–1/10、松菸 S102、時間和免費入場",
+  "note": "兩次搜尋只找到日本場資訊，沒有台北場第二來源"
+ },
+ {
+  "slug": "pokemon-30th-metro-zhongxiao-fuxing-2026",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "12/10–2/27、每日 12:30–19:30、付費區內、貼紙贈品",
+    "https://pokemonhubs.com/news/pokemon-30th-anniversary-taipei-metro-pop-up-store/"
+   ],
+   [
+    "2/27 結束、時間與地點相同",
+    "https://www.nownews.com/news/6902200"
+   ]
+  ],
+  "left_for_human": "",
+  "note": ""
+ },
+ {
+  "slug": "taku-ichiban-qsquare-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [],
+  "left_for_human": "只有巴哈一個來源，這次打不開。請核對京站 5 樓、12/22–2/14 和時間",
+  "note": "兩次搜尋沒有找到第二來源"
+ },
+ {
+  "slug": "taku-ichiban-r79-2026",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "11/5–1/24、每日 11:00–21:30、R79 中山地下書街",
+    "https://www.4gamers.com.tw/news/detail/83110/ippopupstore-r79-20261105"
+   ]
+  ],
+  "left_for_human": "盲抽單價與入場方式來源沒寫",
+  "note": "單一來源，但內容相符"
+ },
+ {
+  "slug": "toho-godzilla-lalaport-2026",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "9/24–1/4、B1F 迷你廣場",
+    "https://news.gamebase.com.tw/news/detail/99441478"
+   ],
+   [
+    "1/4 結束、B1F",
+    "https://travel.udn.com/travel/story/7160/9845125"
+   ],
+   [
+    "官網列有此快閃店",
+    "https://www.mitsui-shopping-park.com.tw/lalaport/nangang/tw/news_list.html?type=0"
+   ]
+  ],
+  "left_for_human": "營業時間來源沒寫",
+  "note": ""
+ },
+ {
+  "slug": "harry-potter-winter-taipei-dome-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "台北場 12/11–1/3、遠東 Garden City 7樓（高雄場才是 12/4–1/10）",
+    "https://supertaste.tvbs.com.tw/hot/362854"
+   ]
+  ],
+  "left_for_human": "台北場日期只有食尚玩家一個來源；營業時間、是否免費都查不到",
+  "note": "目前寫的日期與來源一致，沒有混到高雄場"
+ },
+ {
+  "slug": "avengers-popup-taipei-dome-2026",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "12/5–1/10、2樓售票大廳、平假日時間、海報門檻",
+    "https://www.nownews.com/news/6900935"
+   ],
+   [
+    "1/10 結束、2樓、王座拍照限 12/27 前",
+    "https://supertaste.tvbs.com.tw/hot/362971"
+   ]
+  ],
+  "left_for_human": "是否免費入場來源沒寫",
+  "note": "時間是 12/16 起適用"
+ },
+ {
+  "slug": "beast-kingdom-hot-toys-syntrend-2026",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "12/12–1/12、1樓十二立方、時間",
+    "https://www.nownews.com/news/6900935"
+   ],
+   [
+    "日期、地點、滿 2,500 元送提袋",
+    "https://www.techbang.com/posts/135645-beast-kingdom-hot-toys-doctor-doom-avengers-exhibition"
+   ]
+  ],
+  "left_for_human": "是否免費入場來源沒寫",
+  "note": ""
+ },
+ {
+  "slug": "wheres-wally-xiangti-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "12/22 報導寫「即日起」到 1/17",
+    "https://www.nownews.com/news/6902822"
+   ],
+   [
+    "12/19 報導已寫「即日起」到 1/17，營業時間未公布",
+    "https://travel.yam.com/article/141998"
+   ],
+   [
+    "12/4 起、到 1/1 的是市府東南廣場裝置，不是香堤",
+    "https://www.mirrormedia.mg/story/20261204-145cnt-223852"
+   ]
+  ],
+  "left_for_human": "開始日查不到：12/22 只是報導日，12/19 的報導已寫即日起。快閃店營業時間也沒寫",
+  "note": "結束日 1/17 有兩個來源"
+ },
+ {
+  "slug": "sanrio-picocici-city-mall-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "12/7 報導寫「即日起」到 1/18、第12廣場、時間",
+    "https://www.walkerland.com.tw/subject/view/425910"
+   ],
+   [
+    "1/18 結束、地點、時間相同",
+    "https://keedan.com/track/2026/11/24/taipei-popup-stores-markets-2026-december/"
+   ]
+  ],
+  "left_for_human": "開始日查不到，12/7 只是報導日；是否免費入場也沒寫",
+  "note": "其他欄位都有兩個來源"
+ },
+ {
+  "slug": "cat-hug-lalaport-2026",
+  "verdict": "fix",
+  "changes": {
+   "bonus": "單筆滿 700 元送聖誕小卡；另有夜光酷卡免費拿，送完為止"
+  },
+  "evidence": [
+   [
+    "12/16–1/14、1F 中央廣場、小卡門檻 700 元、夜光酷卡",
+    "https://www.walkerland.com.tw/subject/view/426034"
+   ]
+  ],
+  "left_for_human": "日期只有窩客島一個來源；營業時間沒寫",
+  "note": "改的是 bonus 欄"
+ },
+ {
+  "slug": "noodoll-nanxi-2026",
+  "verdict": "fix",
+  "changes": {
+   "rule": "free",
+   "price": "免費入場，商品另計",
+   "entry": "免費入場"
+  },
+  "evidence": [
+   [
+    "日期、三館1樓、每日前 10 名送海報；標題寫免費快閃店",
+    "https://woman.udn.com/woman/story/123162/9913609"
+   ],
+   [
+    "日期、地點、贈品相同",
+    "https://www.ctwant.com/article/509691/"
+   ]
+  ],
+  "left_for_human": "營業時間來源沒寫",
+  "note": "免費的依據是 udn 標題，內文沒再說明"
+ },
+ {
+  "slug": "wasabi-bear-nanxi-2026",
+  "verdict": "fix",
+  "changes": {
+   "rule": "free",
+   "price": "免費入場，商品另計",
+   "entry": "免費入場",
+   "add_src": [
+    [
+     "Marie Claire",
+     "https://www.marieclaire.com.tw/lifestyle/whats-hot/97746"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "日期、一館1樓、依百貨營業時間；標題寫免費快閃店",
+    "https://woman.udn.com/woman/story/123162/9913609"
+   ],
+   [
+    "第二來源：日期、地點、贈品門檻相同",
+    "https://www.marieclaire.com.tw/lifestyle/whats-hot/97746"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "免費的依據是 udn 標題，內文沒再說明"
+ },
+ {
+  "slug": "shaun-the-sheep-xinyi-a11-2026",
+  "verdict": "fix",
+  "changes": {
+   "rule": "free",
+   "price": "免費參觀，商品另計",
+   "entry": "免費體驗當店長；週末 14:00–17:00 有現場表演",
+   "add_src": [
+    [
+     "NOWnews",
+     "https://www.nownews.com/news/6891773"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "A11 11/12–1/4、另兩站日期、免費體驗",
+    "https://supertaste.tvbs.com.tw/hot/362423"
+   ],
+   [
+    "第二來源：A11 1/4 結束、週末表演時間",
+    "https://www.nownews.com/news/6891773"
+   ]
+  ],
+  "left_for_human": "營業時間來源沒寫",
+  "note": ""
+ },
+ {
+  "slug": "hatsune-miku-bookoff-2026",
+  "verdict": "fix",
+  "changes": {
+   "add_src": [
+    [
+     "食尚玩家",
+     "https://supertaste.tvbs.com.tw/hot/361929"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "12/5–1/10、1樓、購物袋門檻",
+    "https://animeanime.jp/release/prtimes/20261203/331471.html"
+   ],
+   [
+    "店址延平南路38號、12/5 開幕、10:00–22:00",
+    "https://supertaste.tvbs.com.tw/hot/361929"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "內容都正確，只補營業時間的來源；原列的 KEEDAN 頁這次沒看到初音這一項"
+ },
+ {
+  "slug": "mr-love-cayenne-zhongxiao-2026",
+  "verdict": "fix",
+  "changes": {
+   "entry": "全預約制；當天要打電話或現場詢問"
+  },
+  "evidence": [
+   [
+    "12/3–1/17、忠孝店時間",
+    "https://www.cayenne-cafe.com.tw/news.aspx"
+   ],
+   [
+    "預約規則、低消 300 元、服務費 10%、90 分鐘",
+    "https://news.para-daily.com/2026/12/03/mr-love-queens-choice-cayenne-cafe-collab-1130/"
+   ]
+  ],
+  "left_for_human": "周邊滿額贈的金額來源沒寫",
+  "note": ""
+ },
+ {
+  "slug": "idolish7-cayenne-yongkang-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "12/10–1/10、永康店 11:00–20:00",
+    "https://www.cayenne-cafe.com.tw/news.aspx"
+   ]
+  ],
+  "left_for_human": "「不用預約、免費入店、取消限購」只寫在凱岩 Threads，這次讀不到，請看一眼",
+  "note": "日期與時間已由官網確認"
+ },
+ {
+  "slug": "ouran-fanfans-ximen-2026",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、5樓、80 分鐘、低消 350 元、服務費、贈品",
+    "https://supertaste.tvbs.com.tw/food/362524"
+   ],
+   [
+    "11/19–1/12、最後點餐 19:00",
+    "https://travel.udn.com/travel/story/7193/9893401"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "主餐價格區間沒有再核對到"
+ },
+ {
+  "slug": "maplestory-tsukuyomi-ximen-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "12/18–1/17、台北西門店、贈品",
+    "https://www.nownews.com/news/6900048"
+   ],
+   [
+    "店址武昌街二段29號3樓",
+    "https://ifoodie.tw/restaurant/6006b1732261390cfdfdc7ab-%E6%9C%88%E8%AE%80%E5%A5%B3%E5%83%95%E5%92%96%E5%95%A1-%E5%8F%B0%E5%8C%97%E5%BA%97"
+   ],
+   [
+    "店址相同（2024 年報導）",
+    "https://www.beauty321.com/post/63509"
+   ]
+  ],
+  "left_for_human": "活動期間的時間、低消、要不要預約沒寫。2024 年資料是平日 14–22 點、週末 12–22 點、低消 200 元，請問店家",
+  "note": "日期與地址已確認"
+ },
+ {
+  "slug": "honkai-3rd-sora-link-2026",
+  "verdict": "fix",
+  "changes": {
+   "note": "12/27 就結束；原訂 10/23 開幕，當天因颱風停業",
+   "add_src": [
+    [
+     "4Gamers",
+     "https://www.4gamers.com.tw/news/detail/82812/honkaiimpact-3rd-soralink-collab-261022"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "檔期 10/23–12/27、10/23 颱風停業、滿 800 元贈品",
+    "https://www.4gamers.com.tw/news/detail/82812/honkaiimpact-3rd-soralink-collab-261022"
+   ],
+   [
+    "日期、三創 8樓",
+    "https://www.moelong.com/moelongnews/archives/68512"
+   ]
+  ],
+  "left_for_human": "營業時間、訂位規則、低消來源沒寫",
+  "note": "start 保留公告日 10/23；4Gamers 寫預計 10/24 開門"
+ },
+ {
+  "slug": "meridian-project-kami-cafe-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [],
+  "left_for_human": "只有 KaMi cafe 的 Threads，這次讀不到。請核對 12/10–1/3、4樓、低消 180 元、預約方式和營業時間",
+  "note": "兩次搜尋沒有第二來源"
+ },
+ {
+  "slug": "little-prince-ntsec-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "9/1–4/30、科教館 8樓",
+    "https://ec.ltn.com.tw/article/breakingnews/5558420"
+   ],
+   [
+    "8樓東側、場次時間、週一休、滿 120 公分",
+    "https://www.kkday.com/zh-tw/product/770736"
+   ]
+  ],
+  "left_for_human": "票價 800／640 元沒有任何頁面能確認；親子套票比一張一般票便宜，可能是每人價。請看 KKday 票種頁",
+  "note": "日期、地點、時間都已確認；票價確認前建議先不顯示"
+ },
+ {
+  "slug": "mr-donothing-huashan-2026",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "10/30–1/5、11:00–21:00、中3B 館 1樓玻璃屋、週末簽名",
+    "https://www.huashan1914.com/exhibition/MrDonothingin華山1914"
+   ]
+  ],
+  "left_for_human": "是否免費入場官網沒寫",
+  "note": ""
+ },
+ {
+  "slug": "house-cats-club-huashan-2026",
+  "verdict": "fix",
+  "changes": {
+   "note": "日本品牌 Orneko 與插畫家 HONGAMA 的貓咪角色企劃"
+  },
+  "evidence": [
+   [
+    "確有此活動：12/11–1/3、12:00–21:00、中4B 館，五隻貓角色快閃店",
+    "https://www.huashan1914.com/exhibition/小器生活華山店"
+   ]
+  ],
+  "left_for_human": "是否免費入場官網沒寫",
+  "note": "確實是角色活動，可以保留"
+ },
+ {
+  "slug": "cwt-75-ntu-2027",
+  "verdict": "fix",
+  "changes": {
+   "note": "同人創作活動，由 CWT 主辦，非動漫官方活動"
+  },
+  "evidence": [
+   [
+    "2/13–2/14、台大綜合體育館 1、3、4樓",
+    "https://www.comicworld.com.tw/"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "時間與票價官網仍未公布"
+ },
+ {
+  "slug": "blue-archive-only-7-2027",
+  "verdict": "fix",
+  "changes": {
+   "entry": "到 3 樓售票處買票；Cosplay 要先登記、現場付款"
+  },
+  "evidence": [
+   [
+    "1/9、5樓、10:30–16:00、250 元、3樓售票、同人活動",
+    "https://sites.google.com/view/bluearchiveonly7intaiwa"
+   ]
+  ],
+  "left_for_human": "",
+  "note": ""
+ },
+ {
+  "slug": "nintama-only-2027",
+  "verdict": "fix",
+  "changes": {
+   "rule": "ticket",
+   "entry": "要買票，票價尚未公布；Cosplay 要先登記"
+  },
+  "evidence": [
+   [
+    "3/6、5樓、10:30–16:00、同人活動",
+    "https://gj-events.gjs.tw/rakuran/"
+   ],
+   [
+    "一般參加者和 Cosplay 都要票",
+    "https://gj-events.gjs.tw/rakuran/notice.html"
+   ],
+   [
+    "票價未定",
+    "https://www.doujin.com.tw/events/info/2497"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "台灣同人誌中心寫 15:30 結束，以活動官網 16:00 為準"
+ },
+ {
+  "slug": "v2pn-vocaloid-2027",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "3/20–3/21、5樓、主辦未來群像",
+    "https://v2pn.futureimages.tw/2027/"
+   ],
+   [
+    "一般入場 10:30–16:30、18:00 結束、一般票未定",
+    "https://www.doujin.com.tw/events/info/2533"
+   ]
+  ],
+  "left_for_human": "",
+  "note": ""
+ },
+ {
+  "slug": "re-zero-only-2027",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "3/27、10樓、一般入場 10:30–15:30、非官方同人活動",
+    "https://reonlytw2027.wixsite.com/re0nlytw2027"
+   ],
+   [
+    "一般票 220 元、16:00 結束",
+    "https://www.doujin.com.tw/events/info/2565"
+   ]
+  ],
+  "left_for_human": "",
+  "note": ""
+ }
+]

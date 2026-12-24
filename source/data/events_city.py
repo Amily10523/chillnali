@@ -15,13 +15,8 @@ EVENTS = [
         "rule": "ticket",
         "price": "展期單人票 NT$300",
         "entry": "需購票入場",
-        "hi": [
-            "大型交通模型",
-            "10 款全台首賣紀念車",
-        ],
-        "src": [
-            ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
-        ],
+        "hi": ["大型交通模型", "10 款全台首賣紀念車"],
+        "src": [("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015")],
     },
     {
         "slug": "death-note-popup-ximen-2026",
@@ -37,10 +32,7 @@ EVENTS = [
         "rule": "free",
         "price": "免費",
         "entry": "免費入場；來源沒有提到需要預約",
-        "hi": [
-            "和夜神月、L 合影",
-            "巨大死亡筆記本規則牆",
-        ],
+        "hi": ["和夜神月、L 合影", "巨大死亡筆記本規則牆"],
         "src": [
             ("巴哈姆特 GNN", "https://gnn.gamer.com.tw/detail.php?sn=316979"),
             ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
@@ -61,12 +53,8 @@ EVENTS = [
         "rule": "free",
         "price": "免費",
         "entry": "免費入場；來源沒有提到需要預約",
-        "hi": [
-            "繪師望月けい聯名商品",
-        ],
-        "src": [
-            ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
-        ],
+        "hi": ["繪師望月けい聯名商品"],
+        "src": [("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015")],
         "bonus": "滿 NT$500 送明信片；滿 NT$1,000 送波奇塔提袋（數量有限）",
     },
     {
@@ -81,15 +69,14 @@ EVENTS = [
         "end": "2027-01-24",
         "hours": "11:00–21:00（依百貨調整）",
         "rule": "book",
-        "price": "依消費條件入場",
-        "entry": "商售區要用漫遊社官方 LINE 預約；展覽區憑購物特典入場",
-        "hi": [
-            "《鬼滅之刃》新繪主視覺",
-            "ufotable 25 週年",
-        ],
+        "price": "沒列入場費；商售區每滿 NT$500 換 1 張展覽票卡",
+        "entry": "商售區要用漫遊社官方 LINE 實名預約，每週四 12:00 開放；展覽區憑購物票卡入場；餐飲區現場候位",
+        "hi": ["《鬼滅之刃》新繪主視覺", "ufotable 25 週年"],
         "src": [
             ("AniHK", "https://anihk.com/news/ufotable-25th-taipei-webshop-pop-up-december"),
+            ("漫遊社官網", "https://manyougravity.com/events/ufotable-webshop-popup-2026"),
         ],
+        "official": True,
     },
     {
         "slug": "sega-popup-a11-2026",
@@ -103,15 +90,11 @@ EVENTS = [
         "end": "2027-01-04",
         "hours": "依百貨營業時間",
         "rule": "unknown",
-        "price": "來源未寫",
-        "entry": "來源沒寫入場方式",
-        "hi": [
-            "《索尼克》《人中之龍》《女神異聞錄》周邊",
-            "SEGA STORE 首度來台",
-        ],
-        "src": [
-            ("巴哈姆特 GNN", "https://gnn.gamer.com.tw/detail.php?sn=316754"),
-        ],
+        "price": "公告沒寫入場費",
+        "entry": "12/14–12/20 憑當日整理券入場；之後的入場方式以現場公告為準",
+        "hi": ["《索尼克》《人中之龍》《女神異聞錄》周邊", "SEGA STORE 首度來台"],
+        "src": [("巴哈姆特 GNN", "https://gnn.gamer.com.tw/detail.php?sn=316754")],
+        "bonus": "單筆滿 NT$1,000 送 L 夾",
     },
     {
         "slug": "zhenhuan-popup-a8-2026",
@@ -127,13 +110,8 @@ EVENTS = [
         "rule": "free",
         "price": "免費",
         "entry": "免費入場；來源沒有提到需要預約",
-        "hi": [
-            "原版戲服、故宮風牌樓",
-            "台詞隨堂考",
-        ],
-        "src": [
-            ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
-        ],
+        "hi": ["原版戲服、故宮風牌樓", "台詞隨堂考"],
+        "src": [("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015")],
         "bonus": "週六、日前 50 名送小主護甲套",
     },
     {
@@ -150,10 +128,7 @@ EVENTS = [
         "rule": "ticket",
         "price": "早鳥 NT$280（到 1/11）、全票 NT$380",
         "entry": "需購票入場",
-        "hi": [
-            "12 套拍攝戲服與重製皮套",
-            "未公開設計稿",
-        ],
+        "hi": ["12 套拍攝戲服與重製皮套", "未公開設計稿"],
         "src": [
             (
                 "Klook 購票頁",

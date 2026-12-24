@@ -15,10 +15,7 @@ EVENTS = [
         "rule": "free",
         "price": "快閃店免費；匹克球體驗 NT$1,990 起",
         "entry": "快閃店免費逛；打匹克球要先預約梯次",
-        "hi": [
-            "史努比主題匹克球場",
-            "30 款以上聯名商品",
-        ],
+        "hi": ["史努比主題匹克球場", "30 款以上聯名商品"],
         "src": [
             ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
             (
@@ -38,23 +35,25 @@ EVENTS = [
         "spot": "南向製菸工廠東側",
         "start": "2026-12-30",
         "end": "2027-03-01",
-        "hours": "11:00–19:00（依報導，官網未列）",
+        "hours": "11:00–19:00（18:30 最後入場；12/30 從 13:00 開始）",
         "rule": "free",
         "price": "免費",
         "entry": "免費入場；來源沒有提到需要預約",
-        "hi": [
-            "巨型拳套、旋轉立牌",
-            "造型滑板與 100 公分抱枕",
-        ],
+        "hi": ["巨型拳套、旋轉立牌", "造型滑板與 100 公分抱枕"],
         "src": [
             (
                 "松山文創園區官網",
                 "https://www.songshanculturalpark.org/exhibition/activity/38f89fa9-6d40-450c-b3c9-c967a5c8da90",
             ),
             ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
+            (
+                "松菸官網活動頁",
+                "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e",
+            ),
         ],
         "bonus": "單筆滿 NT$1,399 送隨機限定明信片 1 張",
         "official": True,
+        "closed": ["2027-02-05"],
     },
     {
         "slug": "haikyu-10th-exhibition-songshan-2026",
@@ -70,10 +69,7 @@ EVENTS = [
         "rule": "ticket",
         "price": "展期單人票 NT$450、雙人票 NT$830",
         "entry": "需購票入場",
-        "hi": [
-            "巨型螢幕影音劇場",
-            "重溫日向與影山的關鍵比賽",
-        ],
+        "hi": ["巨型螢幕影音劇場", "重溫日向與影山的關鍵比賽"],
         "src": [
             ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
             ("立報傳媒", "https://www.limedia.tw/fea/75207/"),
@@ -81,8 +77,10 @@ EVENTS = [
                 "松山文創園區官網",
                 "https://www.songshanculturalpark.org/exhibition/activity/38f89fa9-6d40-450c-b3c9-c967a5c8da90",
             ),
+            ("展覽官網", "https://uevent.udnfunlife.com/haikyu-anime-10th-exhibition-tw"),
         ],
         "closed": ["2027-02-05"],
+        "official": True,
     },
     {
         "slug": "idolmaster-popup-songshan-2027",
@@ -98,15 +96,13 @@ EVENTS = [
         "rule": "unknown",
         "price": "尚未公布",
         "entry": "入場方式官方尚未公布",
-        "hi": [
-            "6 位偶像的台灣之旅新繪主題",
-            "《學園偶像大師》蒸氣龐克新品",
-        ],
+        "hi": ["6 位偶像的台灣之旅新繪主題", "《學園偶像大師》蒸氣龐克新品"],
         "src": [
             ("偶像大師官網", "https://idolmaster-official.jp/news/01_20408"),
             ("巴哈姆特 GNN", "https://gnn.gamer.com.tw/detail.php?sn=315569"),
         ],
         "official": True,
+        "bonus": "單筆每滿 NT$500 送明信片，滿 NT$1,000 再送紙袋",
     },
     {
         "slug": "pikmin-bloom-journey-taipei-2027",
@@ -122,10 +118,7 @@ EVENTS = [
         "rule": "ticket",
         "price": "NT$590",
         "entry": "要先在 App 內購票，兩天擇一參加；每日票數有限",
-        "hi": [
-            "約 6 公里的散步探索路線",
-            "台北限定飾品皮克敏與實體贈品",
-        ],
+        "hi": ["約 6 公里的散步探索路線", "台北限定飾品皮克敏與實體贈品"],
         "src": [
             ("4Gamers", "https://www.4gamers.com.tw/news/detail/83862/pikmin-bloom-journey-2027"),
             (
@@ -148,10 +141,7 @@ EVENTS = [
         "rule": "ticket",
         "price": "預售 NT$350（到 2/7）、展期 NT$450",
         "entry": "購票時要選參觀日期，不用另外預約時段",
-        "hi": [
-            "日本以外的亞洲首站",
-            "20 位工藝家、近百件作品",
-        ],
+        "hi": ["日本以外的亞洲首站", "20 位工藝家、近百件作品"],
         "src": [
             ("CTWANT", "https://www.ctwant.com/article/502521/"),
             ("NOWnews", "https://www.nownews.com/news/6882987"),

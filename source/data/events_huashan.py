@@ -15,10 +15,7 @@ EVENTS = [
         "rule": "free",
         "price": "免費",
         "entry": "12/21 起自由入場；人多時可能改發當日整理券或提前停止排隊",
-        "hi": [
-            "角色換上醫護造型",
-            "吉伊卡哇診所系列周邊",
-        ],
+        "hi": ["角色換上醫護造型", "吉伊卡哇診所系列周邊"],
         "src": [
             ("窩客島", "https://www.walkerland.com.tw/subject/view/426032"),
             ("聯合報旅遊", "https://travel.udn.com/travel/story/7205/9949911"),
@@ -39,13 +36,8 @@ EVENTS = [
         "rule": "free",
         "price": "免費",
         "entry": "免費入場；來源沒有提到需要預約",
-        "hi": [
-            "咖啡廳主題場景",
-            "大型扭蛋機、DIY 手作區、拍貼機",
-        ],
-        "src": [
-            ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
-        ],
+        "hi": ["咖啡廳主題場景", "大型扭蛋機、DIY 手作區、拍貼機"],
+        "src": [("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015")],
     },
     {
         "slug": "jimmy-head-to-head-huashan-2026",
@@ -61,10 +53,7 @@ EVENTS = [
         "rule": "ticket",
         "price": "展期單人票 NT$450",
         "entry": "需購票入場",
-        "hi": [
-            "五面沉浸投影",
-            "串聯《向左走・向右走》《月亮忘記了》",
-        ],
+        "hi": ["五面沉浸投影", "串聯《向左走・向右走》《月亮忘記了》"],
         "src": [
             ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
             (
@@ -88,13 +77,8 @@ EVENTS = [
         "rule": "free",
         "price": "免費",
         "entry": "免費入場；來源沒有提到需要預約",
-        "hi": [
-            "復古漢堡餐廳主題",
-            "新款公仔鍵帽盲盒",
-        ],
-        "src": [
-            ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
-        ],
+        "hi": ["復古漢堡餐廳主題", "新款公仔鍵帽盲盒"],
+        "src": [("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015")],
         "bonus": "滿額送限定角色金屬吊飾（門檻以現場公告為準）",
     },
     {
@@ -111,13 +95,8 @@ EVENTS = [
         "rule": "free",
         "price": "免費",
         "entry": "免費入場；來源沒有提到需要預約",
-        "hi": [
-            "超過 2 公尺的巨型充氣偶",
-            "英倫主題打卡區、造型雞蛋糕",
-        ],
-        "src": [
-            ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
-        ],
+        "hi": ["超過 2 公尺的巨型充氣偶", "英倫主題打卡區、造型雞蛋糕"],
+        "src": [("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015")],
     },
     {
         "slug": "apothecary-diaries-immersive-huashan-2026",
@@ -129,20 +108,20 @@ EVENTS = [
         "spot": "中4B館",
         "start": "2026-12-19",
         "end": "2027-04-06",
-        "hours": "11:00–19:00（展區 18:00 停止入場）",
+        "hours": "11:00–19:00（展區 18:00 停止售票及入場）",
         "rule": "ticket",
         "price": "展期單次票 NT$650、雙次票 NT$1,190",
         "entry": "需購票入場",
-        "hi": [
-            "走進宮廷場景，和角色互動解謎",
-            "分成「貓貓線」與「壬氏線」",
-        ],
+        "hi": ["走進宮廷場景，和角色互動解謎", "分成「貓貓線」與「壬氏線」"],
         "src": [
             ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
+            ("KKTIX 購票頁", "https://tropicsentertainment.kktix.cc/events/3099c414"),
+            ("華山1914官網", "https://www.huashan1914.com/exhibition/藥師少女的獨語【宮廷的試煉】沉浸體驗展"),
         ],
         "bonus": "打卡可領限定貼紙",
         "closed": ["2027-02-05"],
         "note": "另有報導寫 10:00–18:00，出發前請看官方公告",
+        "official": True,
     },
     {
         "slug": "mermaid-melody-popup-huashan-2026",
@@ -158,13 +137,8 @@ EVENTS = [
         "rule": "free",
         "price": "免費",
         "entry": "免費入場；來源沒有提到需要預約",
-        "hi": [
-            "粉紅貝殼主牆",
-            "7 位公主變身服裝展示",
-        ],
-        "src": [
-            ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
-        ],
+        "hi": ["粉紅貝殼主牆", "7 位公主變身服裝展示"],
+        "src": [("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015")],
         "closed": ["2027-02-05"],
     },
     {
@@ -181,10 +155,7 @@ EVENTS = [
         "rule": "ticket",
         "price": "單線票 NT$550、雙線票 NT$1,050",
         "entry": "展區需購票；展覽商店免費入場",
-        "hi": [
-            "手機接任務的沉浸式解謎",
-            "可選 L 線或奇樂線",
-        ],
+        "hi": ["手機接任務的沉浸式解謎", "可選 L 線或奇樂線"],
         "src": [
             ("展覽官網", "https://deathnote.tropicse.com/"),
             (
@@ -210,13 +181,8 @@ EVENTS = [
         "rule": "free",
         "price": "免費",
         "entry": "免費入場；來源沒有提到需要預約",
-        "hi": [
-            "拉拉熊、角落小夥伴等角色齊聚",
-            "海外巡迴台灣站",
-        ],
-        "src": [
-            ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
-        ],
+        "hi": ["拉拉熊、角落小夥伴等角色齊聚", "海外巡迴台灣站"],
+        "src": [("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015")],
         "closed": ["2027-02-05"],
     },
     {
@@ -233,13 +199,11 @@ EVENTS = [
         "rule": "ticket",
         "price": "展期單人票 NT$450",
         "entry": "需購票入場",
-        "hi": [
-            "海外巡迴首站",
-            "動畫製作幕後與立體場景",
-        ],
+        "hi": ["海外巡迴首站", "動畫製作幕後與立體場景"],
         "src": [
             ("Taiwan News", "https://www.taiwannews.com.tw/zh/news/6464059"),
             ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
+            ("中央社訊息平台新聞稿", "https://www.cna.com.tw/postwrite/chi/448133"),
         ],
         "bonus": "入場送隨機台灣限定特典",
         "closed": ["2027-02-05"],
@@ -258,12 +222,7 @@ EVENTS = [
         "rule": "free",
         "price": "免費",
         "entry": "免費入場；來源沒有提到需要預約",
-        "hi": [
-            "7 個動漫作品打卡點",
-            "超過 600 款周邊",
-        ],
-        "src": [
-            ("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015"),
-        ],
+        "hi": ["7 個動漫作品打卡點", "超過 600 款周邊"],
+        "src": [("食尚玩家", "https://supertaste.tvbs.com.tw/pack/363015")],
     },
 ]

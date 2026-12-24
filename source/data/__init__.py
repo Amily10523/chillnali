@@ -1,9 +1,17 @@
 """把各檔案的資料合起來。活動資料改在 events_*.py，再執行 python3 build.py"""
 
 from .categories import IPS, IP_SLUG, TYPES, VENUES
-from . import events_cafe_expo, events_city, events_huashan, events_songshan
+from . import (
+    events_cafe_expo,
+    events_cafes,
+    events_city,
+    events_huashan,
+    events_malls,
+    events_museums,
+    events_songshan,
+)
 
-CHECKED = "2026-12-24"  # 最後整理日
+CHECKED = "2026-12-25"  # 最後整理日
 
 # 首頁精選（翻牌看板）：放活動 slug，前面的先出現；活動結束會自動收起來
 FEATURED = [
@@ -13,8 +21,14 @@ FEATURED = [
 ]
 
 DEFAULTS = {"bonus": "", "closed": [], "official": False, "note": ""}
-EVENTS = [
-    {**DEFAULTS, **e}
-    for f in (events_huashan, events_songshan, events_city, events_cafe_expo)
-    for e in f.EVENTS
+# 每個檔案最後整理的日期；單檔活動重新核對過，就在那一檔加上 "checked"
+FILES = [
+    (events_huashan, "2026-12-25"),
+    (events_songshan, "2026-12-25"),
+    (events_city, "2026-12-25"),
+    (events_cafe_expo, "2026-12-25"),
+    (events_malls, "2026-12-25"),
+    (events_cafes, "2026-12-25"),
+    (events_museums, "2026-12-25"),
 ]
+EVENTS = [{**DEFAULTS, "checked": day, **e} for f, day in FILES for e in f.EVENTS]

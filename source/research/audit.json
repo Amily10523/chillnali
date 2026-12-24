@@ -1,0 +1,539 @@
+[
+ {
+  "slug": "chiikawa-clinic-huashan-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、時間、中2館（官網）",
+    "https://www.huashan1914.com/exhibition/「Chiikawa Clinic」華山快閃店"
+   ],
+   [
+    "12/21 起自由入場（報導）",
+    "https://news.tvbs.com.tw/life/4054853"
+   ]
+  ],
+  "left_for_human": "優先度低：只剩入場方式沒有官方頁面佐證，可看 https://linktr.ee/0percent.taipei",
+  "note": "現有資料與來源一致。"
+ },
+ {
+  "slug": "brunch-brother-cafe-huashan-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "只有報導佐證",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ],
+  "left_for_human": "優先度低：官方頁面未查，請看華山官網或主辦粉專。",
+  "note": "只比對食尚玩家，沒有做第二次查證。"
+ },
+ {
+  "slug": "jimmy-head-to-head-huashan-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、時間、票價、2/5 休館（報導）",
+    "https://supertaste.tvbs.com.tw/travel/362732"
+   ]
+  ],
+  "left_for_human": "優先度低：官方頁面沒搜到；報導寫 2/5 除夕休館，確認後可補。",
+  "note": "現有資料與食尚玩家一致；沒有另外查到官方頁面。"
+ },
+ {
+  "slug": "sanrio-besties-popup-huashan-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "只有報導佐證",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ],
+  "left_for_human": "優先度低：官方頁面沒搜到。",
+  "note": "現有資料與食尚玩家一致；沒有另外查到官方頁面。"
+ },
+ {
+  "slug": "snoopy-british-time-huashan-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "只有報導佐證",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ],
+  "left_for_human": "優先度低：官方頁面未查，請看華山官網或主辦粉專。",
+  "note": "只比對食尚玩家，沒有做第二次查證。"
+ },
+ {
+  "slug": "apothecary-diaries-immersive-huashan-2026",
+  "verdict": "fix",
+  "changes": {
+   "hours": "11:00–19:00（展區 18:00 停止售票及入場；2/5 除夕休館）",
+   "add_src": [
+    [
+     "KKTIX 購票頁",
+     "https://tropicsentertainment.kktix.cc/events/3099c414"
+    ],
+    [
+     "華山1914官網",
+     "https://www.huashan1914.com/exhibition/藥師少女的獨語【宮廷的試煉】沉浸體驗展"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "時間、票價、休館日、中4B館",
+    "https://tropicsentertainment.kktix.cc/events/3099c414"
+   ],
+   [
+    "中4B館 米酒作業場、日期、時間",
+    "https://www.huashan1914.com/exhibition/藥師少女的獨語【宮廷的試煉】沉浸體驗展"
+   ],
+   [
+    "HOUSE CATS CLUB 也列中4B館，12/11–1/3",
+    "https://www.huashan1914.com/exhibition/小器生活華山店"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "11:00–19:00 正確，10:00–18:00 不對。館別中4B館正確：華山官網把兩檔活動都列在中4B館 米酒作業場，日期重疊，官網沒說明如何分區。"
+ },
+ {
+  "slug": "mermaid-melody-popup-huashan-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、時間、免費、2/5 休館（報導）",
+    "https://www.4gamers.com.tw/news/detail/84055/mermaid-melody-pichi-pichi-pitch-pop-up-store"
+   ]
+  ],
+  "left_for_human": "優先度低：官方頁面沒搜到；報導寫 2/5 除夕休館，確認後可補。",
+  "note": "現有資料與兩家報導一致。"
+ },
+ {
+  "slug": "death-note-immersive-huashan-2026",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、時間、票價",
+    "https://deathnote.tropicse.com/"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "官網列 2/5 除夕休館但標示「待確認」，確定後可補。"
+ },
+ {
+  "slug": "san-x-universe-huashan-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "只有報導佐證",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ],
+  "left_for_human": "優先度低：官方頁面沒搜到。",
+  "note": "食尚玩家另寫 2/5 休館，現有資料沒有。"
+ },
+ {
+  "slug": "dandadan-animation-works-huashan-2026",
+  "verdict": "fix",
+  "changes": {
+   "hours": "10:00–18:00（17:30 停止售票及入場；2/5 除夕休館）",
+   "add_src": [
+    [
+     "中央社訊息平台新聞稿",
+     "https://www.cna.com.tw/postwrite/chi/448133"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "日期、時間、2/5 休館、單人票原價 450（新聞稿）",
+    "https://www.cna.com.tw/postwrite/chi/448133"
+   ]
+  ],
+  "left_for_human": "",
+  "note": ""
+ },
+ {
+  "slug": "taku-ichiban-anime-popup-huashan-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "只有報導佐證",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ],
+  "left_for_human": "優先度低：官方頁面未查，請看華山官網或主辦粉專。",
+  "note": "只比對食尚玩家，沒有做第二次查證。"
+ },
+ {
+  "slug": "snoopy-pickleball-songshan-2026",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、1號倉庫、快閃店 08:00–22:00、NT$1,990／3,590、梯次預約",
+    "https://www.songshanculturalpark.org/exhibition/activity/ad6921e1-0fa6-4f2b-8b0f-e78a16bbc603"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "快閃店「免費」字樣出自食尚玩家。"
+ },
+ {
+  "slug": "attack-on-titan-popup-songshan-2026",
+  "verdict": "fix",
+  "changes": {
+   "hours": "11:00–19:00（18:30 最後入場；12/30 首日 13:00 起；除夕休館）",
+   "add_src": [
+    [
+     "松菸活動頁",
+     "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "日期、時間、免費、除夕休館",
+    "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e"
+   ]
+  ],
+  "left_for_human": "",
+  "note": ""
+ },
+ {
+  "slug": "haikyu-10th-exhibition-songshan-2026",
+  "verdict": "fix",
+  "changes": {
+   "hours": "10:00–18:00（17:30 停止售票及入場；2/5 除夕休館）",
+   "add_src": [
+    [
+     "展覽官網",
+     "https://uevent.udnfunlife.com/haikyu-anime-10th-exhibition-tw"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "時間、票價 450／830、休館日",
+    "https://uevent.udnfunlife.com/haikyu-anime-10th-exhibition-tw"
+   ],
+   [
+    "松菸官網",
+    "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "其餘資料都與官網一致。商售區也要有展覽門票才能進。"
+ },
+ {
+  "slug": "idolmaster-popup-songshan-2027",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、3號倉庫、滿額贈（主辦 12/23 貼文，沒寫時間與入場）",
+    "https://www.facebook.com/tukurifigure"
+   ],
+   [
+    "官網同樣沒寫",
+    "https://idolmaster-official.jp/news/01_20408"
+   ]
+  ],
+  "left_for_human": "營業時間、入場方式、費用在查到的公告裡都沒有，請之後再看 https://www.facebook.com/tukurifigure",
+  "note": "可補充：單筆每滿 NT$500 送明信片，滿 NT$1,000 加贈紙袋。"
+ },
+ {
+  "slug": "pikmin-bloom-journey-taipei-2027",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、09:00–18:00、NT$590、限量",
+    "https://www.songshanculturalpark.org/exhibition/activity/83eaa0d6-e93a-466f-a228-82ee3ea550cc"
+   ]
+  ],
+  "left_for_human": "優先度低：松菸官網連到售票網站，沒提到「App 內購票」，請確認購票管道：https://sccp.tw/ss01Iyi6b",
+  "note": "日期、時間、票價已由松菸官網確認。"
+ },
+ {
+  "slug": "pokemon-craft-exhibition-songshan-2027",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、時間、預售 350／展期 450（報導）",
+    "https://www.4gamers.com.tw/news/detail/82542/pokemon-craft-exhibition-taipei-2027-tickets"
+   ]
+  ],
+  "left_for_human": "優先度低：官網短網址沒有打開確認：https://lihi3.me/0t1Tv",
+  "note": "現有資料與報導一致。"
+ },
+ {
+  "slug": "tomica-plarail-cks-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、時間、17:00 停止入場（報導）",
+    "https://www.mirrormedia.mg/external/setn_1939836"
+   ],
+   [
+    "票價 NT$300（報導）",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ],
+  "left_for_human": "優先度低：票價沒有官方佐證；報導寫 17:00 停止售票及入場，確認後可補。",
+  "note": "日期、時間與兩家報導一致。"
+ },
+ {
+  "slug": "death-note-popup-ximen-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、地點（報導）",
+    "https://www.mirrormedia.mg/external/setn_1958737"
+   ],
+   [
+    "時間、免費（報導）",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ],
+  "left_for_human": "優先度低：時間 11:00–21:00 與免費只有報導寫。",
+  "note": "日期、地點與兩家報導一致。"
+ },
+ {
+  "slug": "chainsaw-man-reze-popup-ximen-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "日期與 6 號店鋪（官方 X）",
+    "https://x.com/CHAINSAW_PLAZA"
+   ],
+   [
+    "12/24 開箱文也沒寫營業時間",
+    "https://news.para-daily.com/2026/12/24/chainsaw-man-reze-pop-up-store-1224/"
+   ]
+  ],
+  "left_for_human": "營業時間、是否要整理券：官方 X 與各報導都沒寫，請看 https://x.com/CHAINSAW_PLAZA 或現場。",
+  "note": "日期、地點已由官方確認。「免費」只有食尚玩家寫。"
+ },
+ {
+  "slug": "ufotable-popup-a11-2026",
+  "verdict": "fix",
+  "changes": {
+   "price": "官網未列入場費；商售區每滿 NT$500 換 1 張展覽票卡（單筆最多 2 張）",
+   "entry": "商售區要用漫遊社官方 LINE 實名預約，每週四 12:00 開放；展覽區憑購物票卡入場；餐飲區現場候位",
+   "add_src": [
+    [
+     "漫遊社活動官網",
+     "https://manyougravity.com/events/ufotable-webshop-popup-2026"
+    ],
+    [
+     "漫遊社官方 LINE（預約）",
+     "https://line.me/R/ti/p/@255hbvsv"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "日期、時間 11:00–21:00（依百貨調整）、預約與入場規則",
+    "https://manyougravity.com/events/ufotable-webshop-popup-2026"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "1/1–1/7 場次：抽選登記 12/24 12:00–12/26 12:00；候補 12/28 12:00–12/29 12:00。"
+ },
+ {
+  "slug": "sega-popup-a11-2026",
+  "verdict": "fix",
+  "changes": {
+   "price": "公告未列入場費；單筆滿 NT$1,000 送 L 夾",
+   "entry": "12/14–12/20 憑當日整理券入場；之後的入場方式以現場公告為準"
+  },
+  "evidence": [
+   [
+    "日期、地點、整理券期間、滿額贈",
+    "https://gnn.gamer.com.tw/detail.php?sn=316754"
+   ]
+  ],
+  "left_for_human": "12/21 後是否自由入場、確切營業時間：公告沒寫，請看 SEGA 或新光三越 A11 公告。",
+  "note": "來源是 GNN 報導，不是官方頁面本身。hours 維持「依百貨營業時間」，rule 維持 unknown。"
+ },
+ {
+  "slug": "zhenhuan-popup-a8-2026",
+  "verdict": "human",
+  "changes": {},
+  "evidence": [
+   [
+    "只有報導佐證",
+    "https://supertaste.tvbs.com.tw/pack/363015"
+   ]
+  ],
+  "left_for_human": "優先度低：官方頁面沒搜到，請看新光三越公告。",
+  "note": "現有資料與食尚玩家一致；沒有另外查到官方頁面。"
+ },
+ {
+  "slug": "kamen-rider-kuuga-25th-syntrend-2027",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、時間、早鳥 280／全票 380",
+    "https://www.klook.com/zh-TW/activity/251750-kamen-rider-kuuga-25th-anniversary-super-kuuga-exhibition/"
+   ]
+  ],
+  "left_for_human": "",
+  "note": ""
+ },
+ {
+  "slug": "detective-conan-myanime-cafe-2026",
+  "verdict": "fix",
+  "changes": {
+   "end": "2027-02-02",
+   "price": "依餐點；單筆滿 NT$900 送角色收藏卡（不是低消）",
+   "entry": "用餐前要先在 inline 線上訂位",
+   "add_src": [
+    [
+     "MyAnime Café 粉專",
+     "https://www.facebook.com/MyAnimeCafe/"
+    ],
+    [
+     "inline 訂位",
+     "https://inline.app/booking/myanimecafe"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "12/24 開幕貼文：期間 12/24–2027/2/2",
+    "https://www.facebook.com/MyAnimeCafe/"
+   ],
+   [
+    "台北三創店線上訂位",
+    "https://inline.app/booking/myanimecafe"
+   ]
+  ],
+  "left_for_human": "低消與確切營業時間沒查到（官方只寫以百貨公布為準）：https://www.facebook.com/MyAnimeCafe/",
+  "note": "粉專是在收到停用 Chrome 的通知之前讀的。粉專 2023 年置頂文寫台北店 11:00–21:30，太舊，未採用。"
+ },
+ {
+  "slug": "zenless-zone-zero-gratte-ximen-2026",
+  "verdict": "fix",
+  "changes": {
+   "spot": "animate Gratte 西門站（西門地下市 4、5 號專櫃）",
+   "hours": "11:00–21:00（飲品 20:00 最後點餐）",
+   "price": "飲品、糖霜餅乾各 NT$180；加購杯墊 NT$170"
+  },
+  "evidence": [
+   [
+    "活動資訊：日期、地址、營業時間、價格",
+    "https://gnn.gamer.com.tw/detail.php?sn=316334"
+   ]
+  ],
+  "left_for_human": "是否要排隊或抽號碼牌：公告沒寫，請看 animate 台灣粉專或現場。",
+  "note": "來源是 GNN 刊出的活動資訊，不是官方頁面本身。餐飲每日限量。rule 維持 unknown。"
+ },
+ {
+  "slug": "nu-carnival-cafe-ouen-2026",
+  "verdict": "fix",
+  "changes": {
+   "hours": "平日梯次 11:00／12:30／14:30／16:00／18:00，假日加開 19:30（1/1 與 1 月每週一公休）",
+   "price": "每人每次至少點 1 杯飲品",
+   "entry": "要先在 inline 訂位；KKTIX 是周邊預購，訂位後憑訂單現場取貨"
+  },
+  "evidence": [
+   [
+    "梯次、公休、低消、訂位規則",
+    "https://capsuleleu.kktix.cc/events/nucarnival2026"
+   ]
+  ],
+  "left_for_human": "inline 訂位網址沒取得，請補連結。",
+  "note": ""
+ },
+ {
+  "slug": "duck-c4-cafe-shilin-2026",
+  "verdict": "fix",
+  "changes": {
+   "spot": "LEIBLE COFFEE（士林區文林路294號）",
+   "hours": "11:00–19:00",
+   "rule": "book",
+   "price": "免費入場；要先買一份甜點才能買合作商品",
+   "entry": "12/25–12/27 要先在 KKTIX 預約時段；其餘平日現場候位、自由入場"
+  },
+  "evidence": [
+   [
+    "日期、時間、地址、預約規則（台灣角川新聞稿）",
+    "https://news.pchome.com.tw/living/meganews/20261221/index-79784786429918335009.html"
+   ]
+  ],
+  "left_for_human": "KKTIX 預約頁網址沒搜到，請補連結。",
+  "note": "主辦新聞稿由報新聞刊出。12/19、12/20 也是預約日，已過。預約日不提供外帶，合作商品只收現金。"
+ },
+ {
+  "slug": "taipei-anime-festival-2027",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、時間",
+    "https://www.ccpa.org.tw/tica/data.php?id=429762&tpl=11"
+   ],
+   [
+    "預售 120（到 1/27）、展期 180",
+    "https://www.ccpa.org.tw/tica/data.php?id=2403655&tpl=11"
+   ]
+  ],
+  "left_for_human": "",
+  "note": ""
+ },
+ {
+  "slug": "taipei-game-show-2027",
+  "verdict": "fix",
+  "changes": {
+   "hours": "09:00–17:00（玩家區）",
+   "price": "預購單人票 NT$200（到 1/20）；周邊套票 NT$350、二日 NT$990、四日 NT$1,390",
+   "entry": "需購票入場；ibon、FamiTicket 預購，現場也有售票",
+   "add_src": [
+    [
+     "電玩展官網票價",
+     "https://tgs.tca.org.tw/?p=tickets_b2c"
+    ]
+   ]
+  },
+  "evidence": [
+   [
+    "時間、票價表",
+    "https://tgs.tca.org.tw/?p=tickets_b2c"
+   ],
+   [
+    "玩家區 1/21–1/24 09:00–17:00",
+    "https://tgs.tca.org.tw/?p=event_info"
+   ]
+  ],
+  "left_for_human": "",
+  "note": "早鳥票 NT$150 已售罄。現場全票金額官網文字沒寫。"
+ },
+ {
+  "slug": "fancy-frontier-48-2027",
+  "verdict": "ok",
+  "changes": {},
+  "evidence": [
+   [
+    "日期、時間、票價、場地",
+    "https://www.f-2.com.tw/"
+   ]
+  ],
+  "left_for_human": "",
+  "note": ""
+ }
+]

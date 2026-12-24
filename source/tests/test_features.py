@@ -40,7 +40,11 @@ def home_filters(r, page):
         page.click(f'#filters [data-v="{v}"]')
         r.check(0 < shown(page) < total, f"時間 {v}")
     page.click('#filters [data-k=when][data-v="all"]')
-    for q, n in {"寶可夢": 1, "松菸": 7, "三創": 2, "找不到的字": 0, "CHIIKAWA": 1}.items():
+    for q in ("寶可夢", "松菸", "三創", "找不到的字", "CHIIKAWA", "南港"):
+        n = page.evaluate(
+            """q => EV.filter(e => !(e.end && e.end < '2026-12-25') && (e.name + e.word + e.ipname + e.vname + e.vshort + e.district + e.tname).toLowerCase().includes(q.toLowerCase())).length""",
+            q,
+        )
         page.fill("#q", q)
         got = shown(page)
         r.check(got == n, f"搜尋 {q}：{got}，應該是 {n}")
@@ -225,7 +229,7 @@ def phone(r, b, errors):
     page.tap('#drawer [data-v="cafe"]')
     page.tap(".go2")
     page.wait_for_timeout(350)
-    r.check(shown(page) == 4, "手機篩選")
+    r.check(shown(page) == sum(e["type"] == "cafe" for e in EVENTS), "手機篩選")
     page.locator(".card:visible .stub").first.tap()
     r.check(page.inner_text("[data-count]") == "1", "手機加入清單")
     page.locator(".card:visible .go").first.tap()
