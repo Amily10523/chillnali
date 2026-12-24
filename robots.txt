@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amily10523.github.io/chillnali/sitemap.xml
