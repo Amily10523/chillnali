@@ -147,7 +147,7 @@ EVENTS = [
         "rule": "unknown",
         "price": "來源未寫",
         "entry": "來源沒寫入場方式",
-        "hi": ["大型雕塑「生與死」", "週末有 Coser 和闖關遊戲"],
+        "hi": ["大型雕塑「生與死」每天可以拍照", "週末有 Coser 和闖關遊戲"],
         "src": [
             (
                 "巴哈姆特 GNN",
@@ -198,7 +198,10 @@ EVENTS = [
         "hi": ["麻吉貓、星期一的布魯斯潮玩商品", "造型氣偶可以拍照"],
         "src": [
             ("自由時報", "https://news.ltn.com.tw/news/life/breakingnews/5676988"),
-            ("互傳媒", "https://hoomedia.com.tw/2026/12/18/187506/"),
+            (
+                "商業處新聞稿",
+                "https://www.contentplatform.info/articles/628301/%E8%A5%BF%E9%96%80play%E6%A8%82%E8%B3%BC%E7%94%BA%E7%99%BD%E5%99%AA%E7%89%B9%E5%8D%80%E7%99%BB%E5%A0%B4%E3%80%8080%E9%96%93%E5%BA%97%E5%AE%B6%E6%B6%88%E8%B2%BB%E6%BB%BF666%E5%85%83%E6%8A%BD%E5%A5%BD/",
+            ),
         ],
         "type": "popup",
         "venue": "ximending",
