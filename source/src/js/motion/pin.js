@@ -89,7 +89,7 @@ export function setupPin(root) {
         dx = e.clientX - r.left - X - 23,
         dy = e.clientY - r.top - Y - 19,
         l = Math.hypot(dx, dy) || 1,
-        n = Math.min(4, l / 12);
+        n = Math.min(2.5, l / 18);
       look.style.transform = `translate(${(dx / l) * n}px,${(dy / l) * n}px)`;
     });
     g.addEventListener('pointerleave', () => {

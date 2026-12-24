@@ -104,7 +104,7 @@
   transition: transform 0.16s ease-out;
 }
 #pin .eye {
-  transform-origin: 50% 19px;
+  transform-origin: 50% 22px;
   animation: bl 4.6s infinite;
 }
 @keyframes bl {
