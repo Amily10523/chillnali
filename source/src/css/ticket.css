@@ -24,17 +24,20 @@
 }
 .face {
   position: relative;
-  display: grid;
-  place-items: center;
-  height: 204px;
-  padding: 44px 18px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 216px;
+  padding: 44px 7px 12px;
   border-bottom: var(--line);
   container-type: inline-size;
   background: var(--ink);
   transition: background-color 0.2s;
 }
 .word {
-  font-size: min(84px, calc(92cqw / max(var(--u), 2.6)));
+  font-size: min(var(--m, 84px), calc(86cqw / max(var(--u), 2.6)));
   font-weight: 900;
   line-height: 1.08;
   text-align: center;
@@ -42,6 +45,36 @@
   -webkit-text-stroke: 3px var(--ink);
   paint-order: stroke fill;
   transition: transform 0.4s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+/* 一句介紹：跟大字排在一起當副標；碰到小卡時，黃色螢光筆從左邊劃過去 */
+.say {
+  display: flex;
+  gap: 8px;
+  padding: 2px 9px 3px;
+  border-radius: 7px;
+  background: linear-gradient(var(--yellow), var(--yellow)) no-repeat 0 0 / 0 100%;
+  font-family: 'Chiron Say', 'Chiron GoRound TC', sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+  color: #fff;
+  white-space: nowrap;
+  transition:
+    background-size 0.45s cubic-bezier(0.3, 0.8, 0.3, 1),
+    color 0.2s 0.08s;
+}
+.say b {
+  font-weight: 700;
+  color: var(--orange);
+  transition: color 0.2s 0.08s;
+}
+.lit .say,
+.card:focus-within .say {
+  background-size: 100% 100%;
+  color: var(--deep);
+}
+.lit .say b,
+.card:focus-within .say b {
+  color: var(--ink);
 }
 .tags {
   position: absolute;
@@ -172,6 +205,13 @@
 @media (hover: hover) {
   .card:hover .face {
     background: var(--orange);
+  }
+  .card:hover .say {
+    background-size: 100% 100%;
+    color: var(--deep);
+  }
+  .card:hover .say b {
+    color: var(--ink);
   }
   .card:hover .word {
     transform: scale(1.06) rotate(-3deg);

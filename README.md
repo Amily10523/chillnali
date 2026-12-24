@@ -19,7 +19,7 @@
 
 哪些活動可以放、哪些先待定，看 [收錄規範](source/RULES.md)。
 
-在 `source/data/events_*.py` 新增或修改一段，並更新 `source/data/__init__.py` 的最後整理日。
+在 `source/data/events_*.py` 新增或修改一段，並更新 `source/data/__init__.py` 的最後整理日。封面大字沒用過的，再到 `source/data/intros.py` 加一句介紹。
 
 | 欄位 | 說明 |
 | --- | --- |

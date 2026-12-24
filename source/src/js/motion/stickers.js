@@ -33,7 +33,15 @@ export function setupStickers(root) {
       s = status(e),
       day = s === 'upcoming' || s === 'later' || !e.end ? e.start : e.end;
     const data = [
-      [SHAPE[e.type], '#FFE58A', '#132F78', SHORT[e.type], '-12deg', l - 14, t + 176],
+      [
+        SHAPE[e.type],
+        '#FFE58A',
+        '#132F78',
+        SHORT[e.type],
+        '-12deg',
+        l - 14,
+        t + c.offsetHeight - 6,
+      ],
       [DISC, '#1F4DB8', '#fff', md(day), '10deg', l + w + 6, t + 72],
       [
         PLACE,

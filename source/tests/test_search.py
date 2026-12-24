@@ -2,6 +2,7 @@
 
 import json
 import re
+import sys
 import xml.etree.ElementTree as ET
 from collections import Counter, deque
 from html import unescape
@@ -9,6 +10,10 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin
 
 from server import DIST, Report
+
+sys.path.insert(0, str(DIST.parent))
+from data import EVENTS
+from data.intros import INTROS
 
 SITE = "https://amily10523.github.io/chillnali/"
 
@@ -113,6 +118,9 @@ def main():
     locs = [x.text for x in ET.parse(DIST / "sitemap.xml").iter(ns)]
     r.check(sorted(locs) == sorted(SITE + k for k in index), "sitemap 和頁面對不起來")
     r.check(f"Sitemap: {SITE}sitemap.xml" in (DIST / "robots.txt").read_text(), "robots.txt")
+    words = {e["word"] for e in EVENTS}
+    r.check(words <= set(INTROS), f"沒有介紹：{words - set(INTROS)}")
+    r.check(all(sum(0.5 if c.isascii() else 1 for c in t) <= 17 for _, t, _ in INTROS.values()), "介紹超過 17 個字")
     print(f"共 {len(pages)} 頁，可收錄 {len(index)} 頁，從首頁最多點 {max(depth.values())} 次")
     return r.done("搜尋架構")
 

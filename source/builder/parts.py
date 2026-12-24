@@ -3,6 +3,7 @@
 from html import escape as h
 
 from data import EVENTS, IP_SLUG, IPS, TYPES, VENUES
+from data.intros import INTROS
 
 from .facts import RULE, in_month, next_date, status, text_width, venue
 from .link import link
@@ -37,18 +38,26 @@ def when(e):
     )
 
 
+def _intro(e):
+    """票面下緣的一句介紹，給不認識這個作品的人看"""
+    if e["word"] not in INTROS:
+        return ""
+    kind, text, _ = INTROS[e["word"]]
+    return f'<span class="say"><b>{h(kind)}</b>{h(text)}</span>'
+
+
 def card(e):
     """首頁和分類頁的活動卡"""
     k = _order.setdefault(e["slug"], len(_order)) % 4
     word = e["word"]
     # 太長又有空格的名字會換行，寬度看最長的那一段
-    width = text_width(word)
+    width, small = text_width(word), ""
     if width > 4.4 and " " in word:
-        width = max(map(text_width, word.split()))
+        width, small = max(map(text_width, word.split())), ";--m:52px"
     return (
         f'<article class="card k{k}" data-slug="{e["slug"]}"><a class="go" href="{event_url(e)}">'
         f'<span class="face"><span class="tags">{tags(e)}</span>'
-        f'<b class="word" aria-hidden="true" style="--u:{width:.1f}">{h(word)}</b></span>'
+        f'<b class="word" aria-hidden="true" style="--u:{width:.1f}{small}">{h(word)}</b>{_intro(e)}</span>'
         f'<span class="t"><h3>{h(e["name"])}</h3>{when(e)}</span></a>{add_button(e, "stub")}</article>'
     )
 
