@@ -60,6 +60,7 @@ def _table(e):
         ("入場", e["entry"]),
         ("贈品", e["bonus"]),
         ("提醒", e["note"]),
+        ("年齡", e["age"]),
     ]
     body = "".join(f"<tr><th scope=row>{a}</th><td>{h(b)}</td></tr>" for a, b in rows if b)
     return (
@@ -78,17 +79,21 @@ def _questions(e):
         until = f"{who}到 {e['end'][:4]} 年 {md(e['end'])}。"
     else:
         until = f"{who}的結束日，官方還沒公布。"
-    return [
+    questions = [
         (f"{who}需要預約嗎？", need),
         (f"{who}到什麼時候？", until),
         (f"{who}有什麼看點？", "、".join(e["hi"]) + "。"),
     ]
+    if e["age"]:
+        questions.append((f"未滿 18 歲可以去{who}嗎？", e["age"] + "。"))
+    return questions
 
 
 def _qa(e, questions):
     points = "".join(f"<li>{h(x)}</li>" for x in e["hi"])
     out = [f"<div><h2>{h(q)}</h2><p>{h(a)}</p></div>" for q, a in questions[:2]]
     out.append(f"<div><h2>{h(questions[2][0])}</h2><ul>{points}</ul></div>")
+    out += [f"<div><h2>{h(q)}</h2><p>{h(a)}</p></div>" for q, a in questions[3:]]
     return f'<section class="qa">{"".join(out)}</section>'
 
 

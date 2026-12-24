@@ -65,6 +65,9 @@ def review(e):
     """（優先, 狀態, AI 初審, 要確認什麼）"""
     a = audit.get(e["slug"], {"verdict": "human"})
     left = a.get("left_for_human") or ""
+    if e["age"]:
+        ask = "未滿 18 歲能不能入場，要看主辦公告"
+        left = f"{left}；{ask}" if left else ask
     if not left:
         return "低", "AI 已核對", {"ok": "資料正確"}.get(a["verdict"], "已修正"), ""
     low = left.startswith("優先度低")

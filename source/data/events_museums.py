@@ -79,10 +79,11 @@ EVENTS = [
         "src": [
             ("CWT 官網", "https://www.comicworld.com.tw/"),
             ("台灣同人誌中心", "https://www.doujin.com.tw/events/info/2437"),
+            ("官網參展規定", "https://www.comicworld.com.tw/Provision/2"),
         ],
         "official": True,
         "note": "同人創作活動，由 CWT 主辦，非動漫官方活動",
-        "hold": "同人作品由粉絲自製，可能有成人刊物；主辦規定還沒確認",
+        "age": "18 禁刊物不賣給未成年人，購買時會查證件。未滿 18 歲能不能入場，官方沒寫，出發前請看官網公告",
     },
     {
         "slug": "blue-archive-only-7-2027",
@@ -102,10 +103,14 @@ EVENTS = [
         "src": [
             ("活動官網", "https://sites.google.com/view/bluearchiveonly7intaiwa"),
             ("台灣同人誌中心", "https://www.doujin.com.tw/events/info/2525"),
+            (
+                "官網 18 禁刊物規則",
+                "https://sites.google.com/view/bluearchiveonly7intaiwa/qa/%E5%8D%81%E5%85%AB%E7%A6%81%E5%88%8A%E7%89%A9%E8%B2%A9%E5%94%AE%E8%A6%8F%E5%89%87",
+            ),
         ],
         "official": True,
         "note": "粉絲自辦活動，非遊戲官方主辦",
-        "hold": "主辦有「十八禁刊物販售規則」，現場可能有成人刊物",
+        "age": "現場有 18 禁刊物，購買時要出示證件。未滿 18 歲能不能入場，官方沒寫，出發前請看官網公告",
     },
     {
         "slug": "nintama-only-2027",
@@ -125,10 +130,11 @@ EVENTS = [
         "src": [
             ("活動官網", "https://gj-events.gjs.tw/rakuran/"),
             ("台灣同人誌中心", "https://www.doujin.com.tw/events/info/2497"),
+            ("官網社團須知", "https://gj-events.gjs.tw/rakuran/circle.html"),
         ],
         "official": True,
         "note": "粉絲自辦活動，非動畫官方主辦",
-        "hold": "同人作品由粉絲自製，可能有成人刊物；主辦規定還沒確認",
+        "age": "18 禁刊物不賣給未滿 18 歲的人。未滿 18 歲能不能入場，官方沒寫，出發前請看官網公告",
     },
     {
         "slug": "v2pn-vocaloid-2027",
@@ -151,7 +157,7 @@ EVENTS = [
         ],
         "official": True,
         "note": "民間團體主辦的創作交流活動",
-        "hold": "同人作品由粉絲自製，可能有成人刊物；主辦規定還沒確認",
+        "age": "官網還沒公布年齡規定，未滿 18 歲請先看官網公告",
     },
     {
         "slug": "re-zero-only-2027",
@@ -171,9 +177,13 @@ EVENTS = [
         "src": [
             ("活動官網", "https://reonlytw2027.wixsite.com/re0nlytw2027"),
             ("台灣同人誌中心", "https://www.doujin.com.tw/events/info/2565"),
+            (
+                "官網入場規範",
+                "https://reonlytw2027.wixsite.com/re0nlytw2027/%E5%85%A5%E5%A0%B4%E8%A6%8F%E7%AF%84",
+            ),
         ],
         "official": True,
         "note": "粉絲自辦活動，非動畫官方主辦",
-        "hold": "同人作品由粉絲自製，可能有成人刊物；主辦規定還沒確認",
+        "age": "購買 18 禁刊物要出示證件。未滿 18 歲能不能入場，官方沒寫，出發前請看官網公告",
     },
 ]

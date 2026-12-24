@@ -65,6 +65,7 @@ def _event(r, page, e, where):
         e["hours"],
         e["bonus"],
         e["note"],
+        e["age"],
         *e["hi"],
     ):
         r.check(need in text, f"{where} 少了「{need}」")

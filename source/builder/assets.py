@@ -13,7 +13,7 @@ from .fonts import make_fonts
 from .settings import DIST, ROOT
 
 ESBUILD = ROOT / "node_modules/.bin/esbuild"
-FIELDS = "slug word name type venue spot start end hours rule price entry bonus closed note ip".split()
+FIELDS = "slug word name type venue spot start end hours rule price entry bonus closed note age ip".split()
 
 
 def bundle(source, *options):
@@ -38,7 +38,9 @@ def data_js():
     for e in EVENTS:
         v = venue(e)
         extra = {"vname": v[0], "vshort": v[1], "district": v[2], "ipname": IPS[e["ip"]]}
-        rows.append({k: e[k] for k in FIELDS} | extra | {"tname": TYPES[e["type"]][0], "checked": e["checked"]})
+        rows.append(
+            {k: e[k] for k in FIELDS} | extra | {"tname": TYPES[e["type"]][0], "checked": e["checked"]}
+        )
     text = json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return f"window.EV={text};"
 

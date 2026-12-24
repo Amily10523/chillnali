@@ -17,6 +17,8 @@
 
 ## 改活動
 
+哪些活動可以放、哪些先待定，看 [收錄規範](source/RULES.md)。
+
 在 `source/data/events_*.py` 新增或修改一段，並更新 `source/data/__init__.py` 的最後整理日。
 
 | 欄位 | 說明 |
@@ -26,6 +28,8 @@
 | `type` | `exhibition` 展覽、`popup` 快閃店、`cafe` 聯名咖啡廳、`convention` 動漫展會 |
 | `start`、`end` | `2026-12-25` 這種格式；結束日還沒公布就留空 |
 | `rule` | `free` 免費、`ticket` 要買票、`book` 要預約、`unknown` 還沒確認 |
+| `age` | 年齡提醒，例如現場有 18 禁刊物；沒有就不用寫 |
+| `hold` | 先不上架的原因；有寫就不會出現在網站 |
 | `src` | 來源，至少一個。來源沒寫的就寫「來源未寫」，不要猜 |
 
 ## 更新網站

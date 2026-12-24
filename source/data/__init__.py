@@ -20,7 +20,7 @@ FEATURED = [
     "pokemon-craft-exhibition-songshan-2027",
 ]
 
-DEFAULTS = {"bonus": "", "closed": [], "official": False, "note": "", "hold": ""}
+DEFAULTS = {"bonus": "", "closed": [], "official": False, "note": "", "age": "", "hold": ""}
 # 每個檔案最後整理的日期；單檔活動重新核對過，就在那一檔加上 "checked"
 FILES = [
     (events_huashan, "2026-12-25"),

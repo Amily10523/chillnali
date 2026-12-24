@@ -20,6 +20,7 @@ function judge(e, d, booked) {
   else todo('開放時間還沒查到，出發前先確認');
   if (!e.end) todo('結束日還沒公布，出發前先確認');
   if (e.note) todo(e.note);
+  if (e.age) todo(e.age);
   if (num(today) - num(e.checked) > 14) todo('資料超過 14 天沒更新，請再看官方公告');
   if (e.end && num(e.end) - num(d) <= 7) add('info', md(e.end) + ' 就結束，要去請把握');
   if (e.rule === 'ticket') add('info', '票價 ' + e.price);
