@@ -24,13 +24,18 @@ export function setupDrawer() {
       d.close();
     }, 220);
   };
-  const open = () => {
+  /* part 是 venue 或 ip 時，打開後直接捲到那一段 */
+  const open = (part) => {
     if (d.open) return;
     d.classList.toggle('nav', !pickFilter);
     d.showModal();
+    const box = $('.db', d),
+      to = part && $('[data-part="' + part + '"]', d);
+    box.scrollTop = to ? to.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - 16 : 0;
   };
   document.addEventListener('click', (e) => {
-    if (e.target.closest('[data-open]')) open();
+    const b = e.target.closest('[data-open]');
+    if (b) open(b.dataset.open);
   });
   /* 拉籤也可以用手指或滑鼠往右拉 */
   const tb = $('.tab');

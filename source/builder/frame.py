@@ -43,8 +43,8 @@ def drawer():
         f'{quick("when", "future", "還沒開始", "chip hm")}{chips("month")}</div>'
         f'<h3>類型</h3><div class="row">{chips("type")}</div>'
         f'<h3 class="hm">入場</h3><div class="row hm">{quick("free", "1", "免費入場")}</div>'
-        f'<h3>場館</h3><div class="row">{chips("venue")}</div>'
-        f'<h3>作品</h3><div class="row">{chips("ip")}</div></div>'
+        f'<h3 data-part="venue">場館</h3><div class="row">{chips("venue")}</div>'
+        f'<h3 data-part="ip">作品</h3><div class="row">{chips("ip")}</div></div>'
         '<div class="df"><button class="btn" data-clear>全部清除</button>'
         f'<button class="btn go2" data-close>看 <span data-res>{len(EVENTS)}</span> 個活動</button></div></dialog>'
     )

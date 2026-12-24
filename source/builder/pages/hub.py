@@ -3,10 +3,11 @@
 from collections import Counter
 from html import escape as h
 
-from data import CHECKED, EVENTS
+from data import CHECKED, EVENTS, IPS, VENUES
 
 from .. import schema
 from ..facts import md
+from ..frame import LINES
 from ..link import link
 from ..parts import band, chips, grid
 from ..settings import NAME
@@ -16,12 +17,14 @@ OTHERS = {"venue": "看其他場館", "ip": "看其他作品", "type": "看其�
 
 def _others(kind, key):
     """下方只放同一類的其他分類：場館頁放場館、作品頁放作品，才不會誤會成「這個場館的某個月」"""
-    only = None
+    only, note, more = None, "", ""
     if kind in ("venue", "ip"):  # 數量多，只放活動最多的 10 個；全部的在篩選選單裡
+        what, total = ("場館", len(VENUES)) if kind == "venue" else ("作品", len(IPS))
         only = [k for k, _ in Counter(e[kind] for e in EVENTS).most_common() if k != key][:10]
-    links = chips(kind, key, only)
+        note = f"<p>這裡先列 {len(only)} 個，其他{what}請點橘色按鈕。</p>"
+        more = f'<button class="chip more" data-open="{kind}">{LINES}全部 {total} 個{what}</button>'
     return (
-        f'<section class="stack"><h2>{OTHERS[kind]}</h2><div class="row">{links}'
+        f'<section class="stack"><h2>{OTHERS[kind]}</h2>{note}<div class="row">{chips(kind, key, only)}{more}'
         f'<a class="chip" href="{link("")}">所有活動</a></div></section>'
     )
 

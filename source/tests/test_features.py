@@ -114,8 +114,18 @@ def category_links(r, page):
     """場館、作品頁下方只放同類的連結，不放月份"""
     for path, kind in (("venues/songshan/", "venue"), ("ip/pokemon/", "ip"), ("month/2027-01/", "month")):
         page.goto(BASE + path)
-        got = page.eval_on_selector_all("main .stack .chip[data-g]", "l => [...new Set(l.map(x => x.dataset.g))]")
+        got = page.eval_on_selector_all(
+            "main .stack .chip[data-g]", "l => [...new Set(l.map(x => x.dataset.g))]"
+        )
         r.check(got == [kind], f"/{path} 下方連結 {got}")
+    for path, kind in (("venues/songshan/", "venue"), ("ip/pokemon/", "ip")):
+        page.goto(BASE + path)
+        page.click(f'main [data-open="{kind}"]')
+        page.wait_for_timeout(400)
+        first = page.locator(f'#drawer [data-g="{kind}"]').first
+        r.check(first.is_visible() and first.bounding_box()["y"] < 900, f"/{path} 打開全部分類")
+        n = page.locator(f'#drawer [data-g="{kind}"]').count()
+        r.check(str(n) in page.inner_text(f'main [data-open="{kind}"]'), f"/{path} 按鈕上的數字 {n}")
 
 
 def board(r, page):
@@ -311,7 +321,17 @@ def transitions(r, page):
 def main():
     r, errors = Report(), []
     with browser() as b:
-        for job in (home_filters, drawer, back_to_top, category_links, board, motion, check_page, list_flow, transitions):
+        for job in (
+            home_filters,
+            drawer,
+            back_to_top,
+            category_links,
+            board,
+            motion,
+            check_page,
+            list_flow,
+            transitions,
+        ):
             c = b.new_context(
                 viewport={"width": 1440, "height": 900}, permissions=["clipboard-read", "clipboard-write"]
             )
