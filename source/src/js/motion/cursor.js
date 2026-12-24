@@ -12,7 +12,7 @@ function onDark(t) {
     hero &&
     mouse.y > $('header').getBoundingClientRect().bottom &&
     mouse.y < hero.getBoundingClientRect().bottom;
-  return !white && !t.closest('.btn,.chip,.answer');
+  return !white && !t.closest('.btn,.chip,.answer,.qa');
 }
 
 export function setupCursor() {
