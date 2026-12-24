@@ -21,6 +21,34 @@ main > .wrap > .hero:first-child,
   font-weight: 300;
   max-width: 38em;
 }
+/* 深藍滿版標題：分類頁、這天想去哪、關於 */
+.band.band {
+  color: #fff;
+  padding: clamp(26px, 3.4vw, 48px) 0 clamp(34px, 4.4vw, 60px);
+  border-image: conic-gradient(var(--ink) 0 0) fill 0/0/0 100vw;
+}
+.band h1 {
+  font-weight: 900;
+  font-size: clamp(38px, 5.6vw, 92px);
+  text-wrap: balance;
+}
+.ck .band h1 {
+  font-size: clamp(46px, 8vw, 120px);
+  line-height: 1.1;
+}
+.band p {
+  font-weight: 400;
+  font-size: clamp(18px, 1.6vw, 23px);
+}
+.band .crumb {
+  padding: 0;
+}
+.band .crumb span {
+  color: #cbd9f8;
+}
+.band :focus-visible {
+  outline-color: #fff;
+}
 .two {
   display: grid;
   grid-template-columns: minmax(0, 1fr) clamp(300px, 26vw, 420px);

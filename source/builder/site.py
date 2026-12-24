@@ -6,10 +6,11 @@ import shutil
 from . import link
 from .assets import write_assets
 from .pages import all_pages
+from .parts import band
 from .settings import DIST, NAME, SITE
 from .shell import NO_INDEX, body, document
 
-NOT_FOUND = '<section class="hero"><h1>這頁不在了</h1><p>活動可能換了網址。</p></section>'
+NOT_FOUND = band("這頁不在了", "<p>活動可能換了網址。</p>")
 
 
 def build_site():

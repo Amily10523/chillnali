@@ -68,10 +68,18 @@ def crumb(items):
     )
 
 
-def chips(kind):
-    """分類連結。都是真的連結，搜尋引擎跟著走得到；首頁點了會變成篩選"""
+def band(title, body, path=()):
+    """滿版深藍標題區：麵包屑、大標、一句說明"""
+    top = crumb(path) if path else ""
+    return f'<section class="hero band">{top}<h1>{h(title)}</h1>{body}</section>'
+
+
+def chips(kind, skip=None, only=None):
+    """分類連結。都是真的連結，搜尋引擎跟著走得到；首頁點了會變成篩選。skip 不列、only 只列這些"""
 
     def one(key, path, text, count=0):
+        if key == skip or (only is not None and key not in only):
+            return ""
         small = f" <small>{count}</small>" if count else ""
         return f'<a class="chip" data-g="{kind}" data-v="{h(key)}" href="{link(path)}">{h(text)}{small}</a>'
 

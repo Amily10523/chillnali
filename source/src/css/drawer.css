@@ -14,8 +14,8 @@
   border: 1.4px solid var(--ink);
   border-left: 0;
   border-radius: 0 10px 10px 0;
-  background: #fff;
-  color: #1f4db8;
+  background: var(--orange);
+  color: var(--deep);
   touch-action: pan-y;
   transition:
     width 0.2s,
@@ -58,6 +58,10 @@
 .tab small[hidden] {
   display: none;
 }
+.more:not(:hover) {
+  background: var(--orange);
+  color: var(--deep);
+}
 .more small {
   display: inline-grid;
   place-items: center;
@@ -65,7 +69,7 @@
   height: 22px;
   padding: 0 6px;
   border-radius: 99px;
-  background: var(--orange);
+  background: #fff;
   color: var(--deep) !important;
   font-weight: 700;
 }
@@ -80,7 +84,7 @@
 @media (hover: hover) {
   .tab:hover {
     width: 34px;
-    background: var(--sky);
+    background: #ffb283;
   }
 }
 @media (max-width: 720px) {

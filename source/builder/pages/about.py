@@ -1,9 +1,10 @@
 """關於趣哪裡"""
 
 from .. import schema
-from ..parts import crumb
+from ..parts import band
 from ..settings import NAME
 
+ABOUT = "台北角色 IP 展覽、快閃店與聯名咖啡廳的整理網站，幫你少查一點，逛得 chill 一點。"
 QA = [
     (
         "為什麼做這個網站？",
@@ -22,9 +23,8 @@ def about():
     path = [("首頁", ""), ("關於趣哪裡", None)]
     qa = "".join(f"<div><h2>{q}</h2><p>{a}</p></div>" for q, a in QA)
     main = (
-        f'{crumb(path)}<section class="hero"><h1>關於趣哪裡</h1><p>{NAME}（chillnali）是台北角色 IP 展覽、快閃店與'
-        "聯名咖啡廳的整理網站，幫你少查一點，逛得 chill 一點。</p></section>"
-        f'<section class="qa">{qa}</section>'
+        band("關於趣哪裡", f"<p>{NAME}（chillnali）是{ABOUT}</p>", path)
+        + f'<section class="qa">{qa}</section>'
     )
     return (
         f"關於 {NAME}",

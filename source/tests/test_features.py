@@ -94,6 +94,30 @@ def drawer(r, page):
         r.check(page.locator(".tab:visible").count() == 0, f"{path} 不該有拉籤")
 
 
+def back_to_top(r, page):
+    for path in ("", "venues/songshan/", f"events/{SLUG}/"):
+        page.goto(BASE + path)
+        page.wait_for_timeout(400)
+        r.check(not page.is_visible(".up"), f"/{path} 在最上面時不該出現回頂部")
+        page.evaluate("scrollTo({top: document.body.scrollHeight, behavior: 'instant'})")
+        page.wait_for_timeout(500)
+        far = page.evaluate("scrollY > innerHeight * 0.8")
+        r.check(page.is_visible(".up") == far, f"/{path} 往下捲後的回頂部")
+        if far:
+            page.click(".up")
+            page.wait_for_function("scrollY === 0", timeout=5000)
+            page.wait_for_timeout(500)
+            r.check(not page.is_visible(".up"), f"/{path} 回到最上面後要收起來")
+
+
+def category_links(r, page):
+    """場館、作品頁下方只放同類的連結，不放月份"""
+    for path, kind in (("venues/songshan/", "venue"), ("ip/pokemon/", "ip"), ("month/2027-01/", "month")):
+        page.goto(BASE + path)
+        got = page.eval_on_selector_all("main .stack .chip[data-g]", "l => [...new Set(l.map(x => x.dataset.g))]")
+        r.check(got == [kind], f"/{path} 下方連結 {got}")
+
+
 def board(r, page):
     page.goto(BASE)
     names = {e["slug"]: e for e in EVENTS}
@@ -287,7 +311,7 @@ def transitions(r, page):
 def main():
     r, errors = Report(), []
     with browser() as b:
-        for job in (home_filters, drawer, board, motion, check_page, list_flow, transitions):
+        for job in (home_filters, drawer, back_to_top, category_links, board, motion, check_page, list_flow, transitions):
             c = b.new_context(
                 viewport={"width": 1440, "height": 900}, permissions=["clipboard-read", "clipboard-write"]
             )

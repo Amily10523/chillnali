@@ -1,0 +1,62 @@
+/* 固定在畫面右邊的「回頂部」，樣子和左邊的篩選拉籤成對；往下捲一段才出現 */
+.up {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  z-index: 40;
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  width: 28px;
+  padding: 13px 0 11px;
+  margin-top: -44px;
+  border: 1.4px solid #1f4db8;
+  border-right: 0;
+  border-radius: 10px 0 0 10px;
+  background: #fff;
+  color: #1f4db8;
+  visibility: hidden;
+  transform: translateX(100%);
+  transition:
+    transform 0.25s,
+    visibility 0.25s,
+    width 0.2s,
+    background-color 0.2s;
+}
+.up.on {
+  visibility: visible;
+  transform: none;
+}
+.up::after {
+  content: '';
+  position: absolute;
+  inset: -6px 0 -6px -14px;
+}
+.up span {
+  writing-mode: vertical-rl;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1;
+}
+.up i {
+  width: 8px;
+  height: 8px;
+  border: solid currentColor;
+  border-width: 2px 0 0 2px;
+  transform: translateY(2px) rotate(45deg);
+}
+@media (hover: hover) {
+  .up:hover {
+    width: 34px;
+    background: var(--sky);
+  }
+}
+@media (max-width: 720px) {
+  .up {
+    width: 22px;
+  }
+  .up::after {
+    inset: -8px 0 -8px -12px;
+  }
+}

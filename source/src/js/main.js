@@ -2,6 +2,7 @@
 import { $ } from './dom.js';
 import { paint, setupPage } from './page.js';
 import { resetDrawer, setupDrawer } from './drawer.js';
+import { setupUp } from './up.js';
 import { setupBoard } from './home/board.js';
 import { setupFilters } from './home/filters.js';
 import { setupCheck } from './check/index.js';
@@ -26,5 +27,6 @@ function init(root) {
 
 setupCursor();
 setupDrawer();
+setupUp();
 window.NALI = { init };
 if (!window.PREVIEW) init(document);

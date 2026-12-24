@@ -56,4 +56,5 @@ def footer():
     return (
         f'<footer><div class="wrap"><div class="row"><a href="{link("about/")}">關於趣哪裡</a>{types}{months}</div>'
         "<p>展期與入場規則以官方公告為準。角色與作品名稱屬原權利人所有。</p></div></footer>"
+        '<button class="up" aria-label="回到最上面"><i aria-hidden="true"></i><span>回頂部</span></button>'
     )

@@ -1,18 +1,4 @@
-/* 這天想去哪：點點底，標題深藍滿版；結果小卡用圖示分「沒問題／還要確認／參考」 */
-.ck .hero {
-  color: #fff;
-  padding: clamp(34px, 5vw, 64px) 0 !important;
-  border-image: conic-gradient(var(--ink) 0 0) fill 0/0/0 100vw;
-}
-.ck .hero h1 {
-  font-weight: 900;
-  font-size: clamp(46px, 8vw, 120px);
-  line-height: 1.1;
-}
-.ck .hero p {
-  font-weight: 400;
-  font-size: clamp(18px, 1.6vw, 23px);
-}
+/* 這天想去哪：結果小卡用圖示分「沒問題／還要確認／參考」 */
 .sr {
   position: absolute;
   width: 1px;
