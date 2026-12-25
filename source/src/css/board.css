@@ -196,12 +196,16 @@
   white-space: nowrap;
   font-weight: 500;
 }
+/* 寬度要寫明：Safari 算不出 container-type: size 的內容有多寬，後面的字會疊上來 */
 .num {
+  --w: 40px;
+  flex: none;
+  width: calc(var(--w) * 3 + 8px);
   height: 62px;
   gap: 4px;
 }
 .num .fl {
-  flex: 0 0 40px;
+  flex: 0 0 var(--w);
   color: var(--deep);
 }
 .num .fl i {

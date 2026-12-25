@@ -31,10 +31,8 @@ footer .row {
 }
 @media (min-width: 1500px) {
   .num {
+    --w: 54px;
     height: 84px;
-  }
-  .num .fl {
-    flex-basis: 54px;
   }
   .num .fl u {
     font-size: 64px;
@@ -72,10 +70,9 @@ footer .row {
     gap: 6px;
   }
   .num {
+    --w: 36px;
+    gap: 4px;
     height: 54px;
-  }
-  .num .fl {
-    flex-basis: 36px;
   }
   .num .fl u {
     font-size: 42px;
