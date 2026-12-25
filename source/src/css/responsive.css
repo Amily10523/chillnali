@@ -121,6 +121,9 @@ footer .row {
     grid-template-columns: minmax(0, 1fr);
     gap: 54px;
   }
+  .card {
+    --lift: 6px;
+  }
   .face {
     height: 206px;
   }

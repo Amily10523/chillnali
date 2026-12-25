@@ -22,6 +22,11 @@
   text-decoration: none;
   overflow: hidden;
 }
+/* 票的下面墊一塊同形狀的淡橘；票面和票根各墊一塊，撕開時會跟著動 */
+.go,
+.stub {
+  box-shadow: var(--lift, 7px) var(--lift, 7px) 0 var(--peach);
+}
 .face {
   position: relative;
   display: flex;
