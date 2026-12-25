@@ -24,7 +24,7 @@ def header():
         f'<header><div class="wrap"><a class="logo" href="{link("")}">{LOGO}'
         "<span>Chill Nali <b>趣哪裡</b></span></a>"
         f'<nav class="main" aria-label="主選單"><a class="btn" href="{link("")}">找活動</a>'
-        f'<a class="btn hot" href="{link("check/")}">這天想去哪 <span data-count>0</span></a></nav></div></header>'
+        f'<a class="btn hot" href="{link("check/")}">我的清單 <span data-count>0</span></a></nav></div></header>'
     )
 
 

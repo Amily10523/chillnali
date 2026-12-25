@@ -1,4 +1,4 @@
-/* 這天想去哪：選日期、算出清單裡哪些能去，再把結果畫出來 */
+/* 我的清單：選日期、算出清單裡哪些能去，再把結果畫出來 */
 import { $, $$, el } from '../dom.js';
 import { dow, iso, md, num, today, weekend } from '../dates.js';
 import { byId } from '../events.js';

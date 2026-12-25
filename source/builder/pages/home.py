@@ -40,7 +40,7 @@ def _lead(featured):
     bigs = "".join(_big(e, i == 0) for i, e in enumerate(featured))
     return (
         '<section class="lead"><div class="intro"><h2>推薦精選</h2>'
-        f'<p>台北的角色<a href="{link("type/exhibition/")}">展覽</a>、<a href="{link("type/popup/")}">快閃店</a>和'
+        f'<p>Chill Nali 趣哪裡（chillnali）整理台北的角色<a href="{link("type/exhibition/")}">展覽</a>、<a href="{link("type/popup/")}">快閃店</a>和'
         f'<a href="{link("type/cafe/")}">聯名咖啡廳</a>，12 月到 3 月一次看。</p>'
         f'<ul class="picks">{picks}</ul></div>'
         f'<div class="board"><div class="flaps word3" aria-hidden="true">{flaps}</div>'

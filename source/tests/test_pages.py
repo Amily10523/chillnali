@@ -2,6 +2,7 @@
 
 import sys
 from pathlib import Path
+from urllib.parse import unquote_plus
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from data import EVENTS, VENUES  # noqa: E402
@@ -78,12 +79,8 @@ def _event(r, page, e, where):
     r.check(page.inner_text("[data-count]") == "1", f"{where} 清單數量")
     button.click()
     r.check(page.inner_text("[data-count]") == "0", f"{where} 移出清單")
-    with page.expect_download() as d:
-        page.click("[data-ics]")
-    ics = Path(d.value.path()).read_text(encoding="utf-8")
-    r.check(
-        f"DTSTART;VALUE=DATE:{e['start'].replace('-', '')}" in ics and e["name"][:6] in ics, f"{where} 行事曆"
-    )
+    cal = unquote_plus(page.get_attribute("[data-cal]", "href"))
+    r.check(f"dates={e['start'].replace('-', '')}/" in cal and e["name"][:6] in cal, f"{where} 日曆連結")
 
 
 if __name__ == "__main__":

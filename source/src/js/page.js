@@ -3,7 +3,6 @@ import { $, $$ } from './dom.js';
 import { md, today } from './dates.js';
 import { byId, status, STATUS } from './events.js';
 import { list, toggle, track } from './store.js';
-import { downloadCalendar } from './calendar-file.js';
 
 /* 清單有變動時，更新數量和每顆按鈕 */
 export function paint(root) {
@@ -52,6 +51,7 @@ export function setupPage(root) {
   $$('[data-out]', root).forEach((a) =>
     a.addEventListener('click', () => track('official_click', { event_slug: a.dataset.out })),
   );
-  const ics = $('[data-ics]', root);
-  if (ics) ics.onclick = () => downloadCalendar(byId[ics.dataset.ics]);
+  $$('[data-cal]', root).forEach((a) =>
+    a.addEventListener('click', () => track('calendar_add', { event_slug: a.dataset.cal })),
+  );
 }

@@ -11,7 +11,7 @@
 | `source/data/` | 活動、場館、作品、首頁精選 |
 | `source/builder/` | 把資料變成網頁：每種頁面一個檔案 |
 | `source/src/css/` | 樣式，一個區塊一個檔案 |
-| `source/src/js/` | 互動：篩選、翻牌、這天想去哪、滑鼠特效 |
+| `source/src/js/` | 互動：篩選、翻牌、我的清單、滑鼠特效 |
 | `source/tests/` | 測試：搜尋架構、每一頁、功能 |
 | `source/fonts/` | 只留網站用到的字的字型，和授權（SIL OFL） |
 

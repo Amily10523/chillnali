@@ -1,7 +1,9 @@
 """活動頁：標題、三段票根、資訊表、問答、來源"""
 
 import re
+from datetime import date, timedelta
 from html import escape as h
+from urllib.parse import urlencode
 
 from data import EVENTS, IP_SLUG, IPS, TYPES
 
@@ -10,6 +12,7 @@ from .. import schema
 from ..facts import md, md_short, period, text_width, venue
 from ..link import link
 from ..parts import add_button, crumb, event_url, tags
+from ..settings import SITE
 
 # 沒有其他提醒時的入場說明，不用重複寫
 PLAIN = ("需購票入場", "免費入場；來源沒有提到需要預約")
@@ -20,6 +23,20 @@ NEED = {
     "book": "要先預約",
     "unknown": "要不要預約，目前還不確定",
 }
+
+
+def _calendar(e):
+    """打開 Google 日曆新增活動的畫面，資料都先填好。整天活動的結束日要多加一天"""
+    end = date.fromisoformat(e["end"] or e["start"]) + timedelta(days=1)
+    return "https://calendar.google.com/calendar/render?" + urlencode(
+        {
+            "action": "TEMPLATE",
+            "text": e["name"],
+            "dates": f"{e['start'].replace('-', '')}/{end:%Y%m%d}",
+            "location": f"{venue(e)[0]} {e['spot']} {venue(e)[3]}",
+            "details": f"{SITE}events/{e['slug']}/",
+        }
+    )
 
 
 def _title(e):
@@ -124,10 +141,10 @@ def _aside(e):
         f'<a class="near" href="{event_url(x)}">{h(x["name"])}<small>{venue(x)[1]}・{period(x)}</small></a>'
         for x in near[:4]
     )
-    ics = "" if links.preview else f'<button class="btn" data-ics="{e["slug"]}">加到行事曆</button>'
     return (
         f'<aside class="stack"><div class="side"><h2>排進行程</h2>{add_button(e, "btn")}'
-        f'<a class="btn" href="{link("check/")}">這天想去哪</a>{ics}</div>\n'
+        f'<a class="btn" href="{link("check/")}">我的清單</a>'
+        f'<a class="btn" href="{h(_calendar(e))}" target="_blank" rel="noopener" data-cal="{e["slug"]}">加到 Google 日曆</a></div>\n'
         f'<div class="side"><h2>{v[2]}還能逛</h2>{links_near or "<p>目前沒有其他活動。</p>"}'
         f'<a class="chip" href="{link(f"venues/{v[5]}/")}">{v[1]}所有活動</a>'
         f'<a class="chip" href="{link("ip/" + IP_SLUG[e["ip"]] + "/")}">{h(IPS[e["ip"]])}所有活動</a></div></aside>'

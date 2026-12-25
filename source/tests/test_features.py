@@ -235,7 +235,7 @@ def list_flow(r, page):
     r.check(page.inner_text("[data-count]") == "2", "首頁加入清單")
     page.click("nav .hot")
     page.wait_for_url("**/check/")
-    r.check(page.locator(".chk").count() == 2, "清單帶到這天想去哪")
+    r.check(page.locator(".chk").count() == 2, "清單帶到我的清單頁")
     page.locator(".chk h3 a").first.click()
     page.wait_for_url("**/events/**")
     r.check(page.inner_text("aside [data-add]") == "已加入 ✓", "活動頁知道已加入")

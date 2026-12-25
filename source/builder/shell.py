@@ -49,7 +49,7 @@ def _json(x):
 
 def body(path, main):
     cls = ' class="ev"' if path.startswith("events/") else ' class="ck"' if path == "check/" else ""
-    side = "" if cls else drawer()  # 活動頁和「這天想去哪」不需要篩選
+    side = "" if cls else drawer()  # 活動頁和「我的清單」不需要篩選
     return f'<body{cls}>{header()}{side}<main><div class="wrap">{main}</div></main>{footer()}</body>'
 
 
